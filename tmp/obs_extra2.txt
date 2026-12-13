@@ -1,0 +1,20 @@
+PARENT 0,0,0,0 pad=0px mar=0px fs=13px lh=16.9px disp=none color=oklch(0.7 0.0361396 129.599) op=1 gap=0px
+TITLE 472,88,48,17 pad=0px mar=0px fs=13px lh=16.9px disp=block color=oklch(0.4 0.0361396 129.599) op=1 gap=normal text=[Aula 7]
+SBITEM[0] 1503,1024,126,12 pad=3px 4px mar=0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=normal
+SBITEM[2] 1633,1024,24,12 pad=0px 4px mar=0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=normal
+  <status-bar-item-icon> 1637,1022,16,16 pad=0px mar=0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=normal text=[]
+SBITEM[3] 1661,1024,223,12 pad=3px 4px mar=0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=normal
+  <status-bar-item-segment> 1665,1024,89,12 pad=0px mar=0px 8px 0px 0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=4px text=[373 palavras]
+  <status-bar-item-segment> 1762,1024,118,12 pad=0px mar=0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=4px text=[2.424 caracteres]
+SBITEM[4] 1888,1024,24,12 pad=0px 4px mar=0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=normal
+  <status-bar-item-segment> 1892,1022,16,16 pad=0px mar=0px fs=12px lh=12px disp=flex color=oklch(1 0.0361396 99.5992) op=1 gap=4px text=[]
+  <status-bar-item-icon sync-status-icon mod-error> 1892,1022,16,16 pad=0px mar=0px fs=12px lh=12px disp=flex color=oklch(0.5 0.1 26.4067) op=1 gap=normal text=[]
+calLeaf 1541,619,365,393 pad=0px mar=8px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) op=1 gap=normal
+rootLeaf 306,57,1215,947 pad=0px mar=0px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) op=1 gap=normal
+rootTabs 300,0,1227,1016 pad=0px mar=0px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) op=1 gap=normal
+sphereTabs 8,490,300,480 pad=0px mar=8px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) op=1 gap=normal
+folder wasCollapsed=true [Aulas]
+CHILDREN 52,176,201,0 pad=0px 0px 0px 4px mar=0px 0px 0px 12px fs=15px lh=19.5px disp=block color=rgb(43, 43, 43) op=1 gap=normal
+  childFile 38,176,215,30 pad=4.004px 7.994px 4.004px 43px mar=0px 0px 2px -20px fs=14px lh=18.2px disp=flex color=oklch(0.5 0.0361396 129.599) op=1 gap=normal
+    content 81,180,83,22 pad=2px 7px mar=0px 6px 0px 0px fs=14px lh=18.2px disp=block color=oklch(0.5 0.086195 19.211) op=1 gap=normal
+restored, collapsed=true

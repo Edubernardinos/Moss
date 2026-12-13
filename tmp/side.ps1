@@ -1,0 +1,17 @@
+param([string]$A, [string]$B, [string]$Out)
+Add-Type -AssemblyName System.Drawing
+$ba = [System.Drawing.Bitmap]::FromFile((Resolve-Path $A).Path)
+$bb = [System.Drawing.Bitmap]::FromFile((Resolve-Path $B).Path)
+$w = [Math]::Min($ba.Width, $bb.Width)
+$h = [Math]::Min($ba.Height, $bb.Height)
+$o = New-Object System.Drawing.Bitmap(($w * 2 + 10), $h)
+$g = [System.Drawing.Graphics]::FromImage($o)
+$g.Clear([System.Drawing.Color]::White)
+$r1 = New-Object System.Drawing.Rectangle(0, 0, $w, $h)
+$g.DrawImage($ba, $r1, $r1, [System.Drawing.GraphicsUnit]::Pixel)
+$r2 = New-Object System.Drawing.Rectangle(($w + 10), 0, $w, $h)
+$g.DrawImage($bb, $r2, $r1, [System.Drawing.GraphicsUnit]::Pixel)
+$g.Dispose()
+$o.Save((Join-Path (Resolve-Path (Split-Path $Out)).Path (Split-Path $Out -Leaf)), [System.Drawing.Imaging.ImageFormat]::Png)
+$o.Dispose(); $ba.Dispose(); $bb.Dispose()
+Write-Output "ok $Out"

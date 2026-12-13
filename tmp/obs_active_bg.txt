@@ -1,0 +1,5 @@
+{
+ "cls": "workspace-tab-header tappable is-active",
+ "bg": "rgb(147, 168, 147)",
+ "rules": []
+}

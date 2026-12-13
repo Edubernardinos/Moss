@@ -1,0 +1,1 @@
+(()=>{const sb=document.querySelector(".status-bar"); if(!sb) return "no sb"; return sb.outerHTML;})()

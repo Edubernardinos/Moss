@@ -1,0 +1,1 @@
+(()=>{const t=document.querySelector(".workspace-split.mod-root .workspace-tab-header");const r=t.getBoundingClientRect();return JSON.stringify({rect:[Math.round(r.x),Math.round(r.y),Math.round(r.width),Math.round(r.height)],margin:getComputedStyle(t).margin,padding:getComputedStyle(t).padding});})()

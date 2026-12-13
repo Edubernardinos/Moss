@@ -1,0 +1,1 @@
+{"tabCy":25.5,"close":{"w":20,"h":20,"y":14,"cy":24},"svg":{"w":16,"h":16,"y":16,"cy":24},"closeCss":{"transform":"matrix(1, 0, 0, 1, -1.06066, -0.848528)","top":"auto","pad":"2px","w":"20px","opacity":"1"}}

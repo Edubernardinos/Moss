@@ -1,0 +1,1 @@
+{"tabs":1,"globes":0,"tl":false,"tr":false,"sphereH":332}

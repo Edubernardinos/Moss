@@ -1,0 +1,1 @@
+(()=>{const f=document.querySelector(".nav-files-container"); if(!f) return "no"; return f.outerHTML.slice(0,200);})()

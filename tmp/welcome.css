@@ -1,0 +1,171 @@
+/* ---------- tela inicial ---------- */
+
+.welcome-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 24px 28px;
+  background: #14170f url('welcome-bg.png') center / cover no-repeat;
+  overflow: auto;
+  font-family: var(--font-interface);
+}
+.welcome-inner {
+  width: min(780px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 26px;
+}
+.welcome-hero { display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 34px; }
+.welcome-mark {
+  width: 92px;
+  height: 92px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  color: #cfe0a8;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(176, 196, 132, 0.5);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.3);
+}
+.welcome-mark svg { width: 58px; height: 58px; }
+.welcome-title {
+  margin: 20px 0 12px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 54px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  line-height: 1;
+  color: #efe9d7;
+}
+.welcome-subtitle { margin: 0; font-size: 17px; line-height: 1.6; color: #b9b6a5; }
+
+.welcome-panel {
+  width: 100%;
+  background: rgba(26, 29, 22, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 4px 0;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(3px);
+}
+.welcome-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 15px 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.065);
+}
+.welcome-row-icon {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 auto;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  color: #cfe0a8;
+  background: rgba(255, 255, 255, 0.028);
+  border: 1px solid rgba(255, 255, 255, 0.055);
+}
+.welcome-row-icon svg { width: 26px; height: 26px; }
+.welcome-row-text { flex: 1; min-width: 0; }
+.welcome-row-title { margin-bottom: 3px; font-size: 18px; font-weight: 500; color: #f0ecdd; }
+.welcome-row-sub { font-size: 13.5px; color: #98998b; }
+
+.welcome-btn {
+  min-width: 98px;
+  height: 41px;
+  padding: 0 22px;
+  border-radius: 8px;
+  border: 1px solid #4c523f;
+  background: transparent;
+  color: #efe9d8;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+.welcome-btn:hover { background: rgba(255, 255, 255, 0.06); }
+.welcome-btn.mod-primary {
+  background: #c9dca6;
+  border-color: #c9dca6;
+  color: #1b2115;
+  font-weight: 600;
+}
+.welcome-btn.mod-primary:hover { background: #d6e6b8; border-color: #d6e6b8; }
+.welcome-btn.mod-sync { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 132px; }
+.welcome-btn.mod-sync svg { width: 17px; height: 17px; }
+
+.welcome-lang-row { display: flex; align-items: center; gap: 22px; padding: 13px 22px 12px; }
+.welcome-lang-icon { width: 56px; flex: 0 0 auto; display: grid; place-items: center; color: #c9c9bb; }
+.welcome-lang-icon svg { width: 24px; height: 24px; }
+.welcome-select { position: relative; flex: 1; }
+.welcome-select select {
+  width: 100%;
+  height: 42px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  color: #efe9d8;
+  padding: 0 42px 0 14px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+.welcome-select select option { background: #1a1d16; color: #efe9d8; }
+.welcome-select-chevron {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: #b9b6a5;
+  pointer-events: none;
+}
+
+/* botões de janela claros sobre o fundo escuro */
+body.welcome-open .titlebar-button {
+  width: 34px;
+  height: 30px;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: #c9ccbe !important;
+}
+body.welcome-open .titlebar-button:hover {
+  background: rgba(255, 255, 255, 0.09) !important;
+  transform: none;
+  filter: none;
+}
+body.welcome-open .titlebar-button:active { transform: scale(0.92); filter: none; }
+body.welcome-open .titlebar-button.mod-close:hover { background: rgba(190, 80, 70, 0.35) !important; }
+
+/* a tela inicial fica acima dos estilos do tema do projeto */
+#welcome .welcome-panel { background: rgba(26, 29, 22, 0.8) !important; border-color: rgba(255, 255, 255, 0.08) !important; }
+#welcome .welcome-btn {
+  background: transparent !important;
+  border: 1px solid #4c523f !important;
+  color: #efe9d8 !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+#welcome .welcome-btn:hover { background: rgba(255, 255, 255, 0.06) !important; }
+#welcome .welcome-btn.mod-primary { background: #c9dca6 !important; border-color: #c9dca6 !important; color: #1b2115 !important; }
+#welcome .welcome-btn.mod-primary:hover { background: #d6e6b8 !important; border-color: #d6e6b8 !important; }
+#welcome .welcome-select select {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #efe9d8 !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  box-shadow: none !important;
+}

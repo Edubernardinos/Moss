@@ -1,0 +1,40 @@
+[
+ {
+  "aria": "2026-12-13",
+  "x": 395,
+  "w": 200,
+  "h": 39,
+  "ml": "0px",
+  "mr": "0px",
+  "pad": "1px 4px 4px",
+  "br": "10px",
+  "bd": "1px solid rgba(0, 0, 0, 0)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "fs": "15px",
+  "gap": "normal",
+  "innerBg": "oklch(0.98 0.0361392 99.6006)",
+  "innerPad": "0px 3px 0px 6px",
+  "innerBr": "8px",
+  "innerH": 34,
+  "act": "workspace-tab-header tappable"
+ },
+ {
+  "aria": "Aula 1-6",
+  "x": 595,
+  "w": 200,
+  "h": 39,
+  "ml": "0px",
+  "mr": "0px",
+  "pad": "1px 4px 4px",
+  "br": "10px",
+  "bd": "1px solid rgba(0, 0, 0, 0)",
+  "bg": "rgba(0, 0, 0, 0)",
+  "fs": "15px",
+  "gap": "normal",
+  "innerBg": "rgba(0, 0, 0, 0)",
+  "innerPad": "0px 3px 0px 6px",
+  "innerBr": "8px",
+  "innerH": 34,
+  "act": "workspace-tab-header tappable is-active mod-active"
+ }
+]

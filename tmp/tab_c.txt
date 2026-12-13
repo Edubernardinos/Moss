@@ -1,0 +1,1 @@
+{"tabW":200,"innerX":6,"innerW":190,"titleX":11,"titleW":181,"textCenterOffset":1}

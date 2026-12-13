@@ -1,0 +1,1 @@
+{"tabW":200,"tabH":39,"innerW":190,"innerH":34,"innerBg":"rgba(0, 0, 0, 0)","innerBs":"none","innerBorder":"0px none oklch(0.5 0.0361392 129.601)","innerPad":"0px 3px 0px 6px","tabPad":"1px 4px 4px","tabBorder":"1px solid oklch(0.2 0.0289114 129.601)"}

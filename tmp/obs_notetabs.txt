@@ -1,0 +1,21 @@
+[
+ {
+  "aria": "Aula 7",
+  "x": 397,
+  "w": 200,
+  "h": 39,
+  "ml": "0px",
+  "mr": "0px",
+  "pad": "1px 4px 4px",
+  "br": "10px",
+  "bd": "0px none oklch(0.5 0.0361396 129.599)",
+  "bg": "rgb(147, 168, 147)",
+  "fs": "15px",
+  "gap": "normal",
+  "innerBg": "rgba(0, 0, 0, 0)",
+  "innerPad": "0px 3px 0px 6px",
+  "innerBr": "10px",
+  "innerH": 34,
+  "act": "workspace-tab-header tappable is-active"
+ }
+]

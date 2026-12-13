@@ -1,0 +1,1 @@
+(()=>{const f=document.querySelector(".nav-folder"); const cs=getComputedStyle(f); return JSON.stringify({bg:cs.backgroundColor, path:f.querySelector(".nav-folder-title")?.dataset.path});})()

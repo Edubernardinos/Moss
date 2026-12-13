@@ -1,0 +1,116 @@
+[
+ {
+  "al": "Explorador de arquivos",
+  "x": 8,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Procurar",
+  "x": 44,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Marcadores",
+  "x": 80,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "",
+  "x": 262,
+  "w": 30,
+  "html": "<divclass=\"clickable-icon\"><svgxmlns=\"http://www.w3.org/2000"
+ },
+ {
+  "al": null,
+  "x": 262,
+  "w": 30,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height=\"24\"v"
+ },
+ {
+  "al": "Desafixar",
+  "x": 570,
+  "w": 20,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height=\"24\"v"
+ },
+ {
+  "al": "Nova aba",
+  "x": 605,
+  "w": 26,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height=\"24\"v"
+ },
+ {
+  "al": null,
+  "x": 1453,
+  "w": 26,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height=\"24\"v"
+ },
+ {
+  "al": "",
+  "x": 1481,
+  "w": 38,
+  "html": "<divclass=\"clickable-icon\"><svgxmlns=\"http://www.w3.org/2000"
+ },
+ {
+  "al": null,
+  "x": 1481,
+  "w": 30,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height=\"24\"v"
+ },
+ {
+  "al": "2026-12-12",
+  "x": 1535,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Links inversos",
+  "x": 1571,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Links de saída",
+  "x": 1607,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Etiquetas",
+  "x": 1643,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Todas as propriedades",
+  "x": 1679,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Sumário",
+  "x": 1715,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"workspace-"
+ },
+ {
+  "al": "Minimizar",
+  "x": 1788,
+  "w": 44,
+  "html": "<svgaria-hidden=\"false\"width=\"12\"height=\"12\"viewBox=\"001212\""
+ },
+ {
+  "al": "Restaurar para baixo",
+  "x": 1832,
+  "w": 44,
+  "html": "<svgaria-hidden=\"false\"width=\"12\"height=\"12\"viewBox=\"001212\""
+ },
+ {
+  "al": "Fechar janela",
+  "x": 1876,
+  "w": 44,
+  "html": "<svgaria-hidden=\"false\"width=\"12\"height=\"12\"viewBox=\"001212\""
+ }
+]

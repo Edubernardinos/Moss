@@ -1,0 +1,15 @@
+GEMINI html=<button class="gemini-ask-btn" aria-label="Perguntar ao Gemini"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"></path></svg><span>Gemini</span></button>
+GEMINI box=314,11,77,22 pad=0px 9px mar=0px 6px fs=10px lh=normal disp=flex color=rgb(43, 43, 43) bd=1px solid oklch(0.2 0.0289117 129.599) ovf=visible ta=center jc=center ai=center
+ROOTPARENT 410,86,58,21 pad=0px mar=0px fs=13px lh=16.9px disp=flex color=oklch(0.7 0.0361396 129.599) bd=0px none oklch(0.7 0.0361396 129.599) ovf=hidden ta=start
+  <view-header-breadcrumb> 410,86,48,21 pad=2px 4px mar=0px fs=13px lh=16.9px disp=block color=oklch(0.7 0.0361396 129.599) bd=0px none oklch(0.7 0.0361396 129.599) ovf=hidden ta=start text=[Aulas]
+  <view-header-breadcrumb-separator> 458,86,10,21 pad=2px 1px mar=0px fs=13px lh=16.9px disp=block color=rgb(107, 107, 107) bd=0px none rgb(107, 107, 107) ovf=visible ta=start text=[/]
+rightTopTabs 1527,0,393,566 pad=0px mar=0px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) bd=0px none rgb(43, 43, 43) ovf=hidden ta=start
+  leaf 1533,57,381,509 pad=0px mar=0px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) bd=0px none rgb(43, 43, 43) ovf=hidden ta=start
+  leafContent 1533,57,381,509 pad=12px mar=0px fs=15px lh=19.5px disp=flex color=oklch(0.5 0.0361396 129.599) bd=4px groove oklch(0.8 0.0381515 145.115) ovf=hidden ta=start
+calTabs 1527,566,393,450 pad=0px mar=0px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) bd=0px none rgb(43, 43, 43) ovf=hidden ta=start
+  leafContent 1542,620,363,391 pad=12px mar=0px fs=15px lh=19.5px disp=flex color=rgb(43, 43, 43) bd=4px groove oklch(0.8 0.0381515 145.115) ovf=hidden ta=start
+navFiles offset=256 client=240 scrollW=240 clientH=327 scrollH=907 ovf=hidden auto
+folder classes=tree-item nav-folder box=38,147,216,30 pad=0px mar=8px 0px fs=15px lh=19.5px disp=block color=rgb(43, 43, 43) bd= ovf=hidden ta=start
+CHILDREN 52,176,201,0 pad=0px 0px 0px 4px mar=0px 0px 0px 12px fs=15px lh=19.5px disp=block color=rgb(43, 43, 43) bd= ovf=visible clip ta=start offsetH=0 scrollH=62 computedH=0px maxH=none
+  childFile 38,176,215,30 pad=4.004px 7.994px 4.004px 43px mar=0px 0px 2px -20px fs=14px lh=18.2px disp=flex color=oklch(0.5 0.0361396 129.599) bd=0px none oklch(0.5 0.0361396 129.599) ovf=visible ta=start
+restored collapsed=true

@@ -1,0 +1,34 @@
+[
+ {
+  "sel": ".workspace-tab-header-container",
+  "bg": "oklch(0.65 0.0361396 159.599)"
+ },
+ {
+  "sel": ".workspace-tab-header-inner-close-button:hover",
+  "bg": "rgba(139, 69, 67, 0.2)"
+ },
+ {
+  "sel": ":is(button:not(.excalidraw button, .mod-warning, .mod-cta, .pcr-app button, .cm-panel button), .mobile-toolbar-option, .tappable:not(.mod-ro",
+  "bg": "var(--rtm-btn-bg-normal)"
+ },
+ {
+  "sel": ":is(button:not(.excalidraw button, .pcr-app button, .cm-panel button, .mod-warning, .mod-cta, .mod-success, .mod-error):active, .mobile-tool",
+  "bg": "var(--rtm-btn-bg-active)"
+ },
+ {
+  "sel": ":is(button:not(.excalidraw button, .mod-warning, .mod-cta, .pcr-app button, .cm-panel button), .mobile-toolbar-option, .tappable:not(.mod-ro",
+  "bg": "var(--rtm-btn-bg-hover)"
+ },
+ {
+  "sel": ".mod-sidedock .workspace-tabs:not(.mod-top) > .workspace-tab-header-container > .workspace-tab-header-container-inner .tappable.is-active",
+  "bg": "oklch(from var(--rtm-btn-bg-active) var(--rtm-l-bg-primary-alt) c h)"
+ },
+ {
+  "sel": ".mod-root .workspace-tab-header-inner:not(.mod-root .workspace-tab-header.is-active .workspace-tab-header-inner):hover",
+  "bg": "var(--rtm-tab-inactive-bg-hover)"
+ },
+ {
+  "sel": "body.rtm-ss-zen-mode, .rtm-ss-zen-mode :is(.titlebar, .mod-root, .mod-left, .workspace-tab-header-container, .workspace-tab-container)",
+  "bg": "var(--rtm-zen-mode-bg)"
+ }
+]

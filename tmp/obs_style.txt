@@ -1,0 +1,9 @@
+navFolder :: border=[] top=[1px solid oklch(0.5 0.086195 19.211)] rad=6px bg=rgba(232, 160, 160, 0.14) color=rgb(43, 43, 43) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none rgb(43, 43, 43) beforeW=auto
+navFile :: border=[0px none rgb(43, 43, 43)] top=[0px none rgb(43, 43, 43)] rad=0px bg=rgba(0, 0, 0, 0) color=rgb(43, 43, 43) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none rgb(43, 43, 43) beforeW=auto
+folderTitle :: border=[0px none oklch(0.5 0.086195 19.211)] top=[0px none oklch(0.5 0.086195 19.211)] rad=6px bg=rgba(0, 0, 0, 0) color=oklch(0.5 0.086195 19.211) before="​" beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none oklch(0.5 0.086195 19.211) beforeW=0px
+fileTitle :: border=[0px none oklch(0.5 0.0361396 129.599)] top=[0px none oklch(0.5 0.0361396 129.599)] rad=6px bg=rgba(0, 0, 0, 0) color=oklch(0.5 0.0361396 129.599) before="​" beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none oklch(0.5 0.0361396 129.599) beforeW=0px
+children :: none
+navFiles :: border=[4px ridge oklch(0.9 0.0223676 89.6933)] top=[4px ridge oklch(0.9 0.0223676 89.6933)] rad=10px bg=oklch(0.98 0.0361396 99.5992) color=rgb(43, 43, 43) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none rgb(43, 43, 43) beforeW=auto
+collapseIcon::before content="" w=16px h=16px disp=block
+collapseIcon html=<div class="tree-item-icon collapse-icon is-collapsed"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path
+fileTag html=<div class="nav-file-tag">png</div> ::  bg=rgba(0, 0, 0, 0) color=oklch(0.5 0.0361396 129.599) fs=9px pad=0px 4px rad=10px bd=0px none oklch(0.5 0.0361396 129.599)

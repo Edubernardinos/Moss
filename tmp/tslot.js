@@ -1,0 +1,1 @@
+(() => { const el=document.getElementById("theme-slot"); return "slotChildren="+el.children.length+" textLen="+(el.textContent?el.textContent.length:0); })()

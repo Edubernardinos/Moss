@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' vault: data:; img-src 'self' vault: data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Moss</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="vault.css">
+</head>
+<body class="theme-light rtm-ss-callout-colored-txt rtm-ss-alternative-checkbox rtm-ss-nav-item-title-txt-unwrap-hover rtm-ss-retro-callout">
+  <div id="theme-slot"></div>
+
+  <div class="titlebar">
+    <div class="titlebar-inner">
+      <div class="titlebar-text">Modelagem</div>
+      <div class="titlebar-button-container mod-right">
+        <div class="titlebar-button mod-minimize" id="win-min" aria-label="Minimizar"></div>
+        <div class="titlebar-button mod-maximize" id="win-max" aria-label="Restaurar para baixo"></div>
+        <div class="titlebar-button mod-close" id="win-close" aria-label="Fechar janela"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-container">
+    <div class="horizontal-main-container">
+      <div class="workspace">
+
+        <div class="workspace-split mod-horizontal mod-left-split" id="left-split">
+          <div class="workspace-tabs mod-top left-tabs">
+            <div class="workspace-tab-header-container">
+              <div class="workspace-tab-header-container-inner" id="left-tab-headers"></div>
+              <div class="workspace-tab-header-spacer"></div>
+            </div>
+            <div class="workspace-leaf">
+              <div class="workspace-leaf-content" data-type="file-explorer" id="left-leaf">
+                <div class="nav-header">
+                  <div class="nav-buttons-container" id="explorer-actions"></div>
+                </div>
+                <div class="view-content">
+                  <div class="nav-files-container"></div>
+                  <div class="side-view search-view" id="search-view" hidden>
+                    <div class="search-input-container">
+                      <input type=" search" class="search-input" id="search-input" placeholder="Procurar notas...">
+                    </div>
+                    <div class="search-results" id="search-results"></div>
+                  </div>
+                  <div class="side-view bookmarks-view" id="bookmarks-view" hidden>
+                    <div class="bookmarks-list" id="bookmarks-list"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="workspace-tabs mod-top sphere-tabs">
+            <div class="sphere-filters">
+              <div class="holo-filters-head">
+                <button class="holo-tag-add" id="holo-tag-add" type="button" aria-label="Nova tag de filtro" title="Nova tag de filtro">+</button>
+              </div>
+              <div class="holo-types"></div>
+            </div>
+            <div class="workspace-leaf">
+              <div class="workspace-leaf-content" data-type="holo-graph-view">
+                <div class="view-content">
+                  <canvas id="sphere"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="workspace-sidedock-vault-profile">
+            <div class="workspace-sidedock-vault-profile-inner">
+              <div class="vault-profile-display" id="vault-name">Moss</div>
+              <div class="clickable-icon" id="vault-home" aria-label="Tela inicial"></div>
+              <div class="clickable-icon" id="vault-help" aria-label="Ajuda"></div>
+              <div class="clickable-icon" id="vault-settings" aria-label="Configurações"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workspace-split mod-vertical mod-root" id="root-split">
+          <div class="workspace-tabs mod-top">
+            <div class="workspace-tab-header-container">
+              <button class="gemini-ask-btn" id="gemini" aria-label="Perguntar ao Gemini"></button>
+              <div class="workspace-tab-header-container-inner" id="tabs"></div>
+              <div class="workspace-tab-header-new-tab"><div class="clickable-icon" id="new-tab" aria-label="Nova aba"></div></div>
+              <div class="workspace-tab-header-spacer"></div>
+              <div class="workspace-tab-header-tab-list"><div class="clickable-icon" id="tab-list-center" aria-label="Lista de abas"></div></div>
+            </div>
+            <div class="workspace-leaf">
+              <div class="workspace-leaf-content" data-type="markdown">
+                <div class="view-header">
+                  <div class="view-header-nav-buttons" id="history-buttons"></div>
+                  <div class="view-header-title-container">
+                    <div class="view-header-title-parent" id="crumb-parent"></div>
+                    <div class="view-header-title" id="crumb-title"></div>
+                  </div>
+                  <div class="view-actions" id="view-actions"></div>
+                </div>
+                <div class="view-content">
+                  <div class="markdown-preview-view" id="preview"></div>
+                  <div class="markdown-preview-view live-editor" id="live" hidden></div>
+                  <textarea class="markdown-source-editor" id="source" spellcheck="false" hidden></textarea>
+                  <div class="empty-state" id="empty">Escolha uma nota no explorador.</div>
+                  <div class="empty-state new-tab-view" id="new-tab-view" hidden>
+                    <div class="new-tab-actions">
+                      <button class="new-tab-action" id="draft-new-note" type="button">
+                        <span class="new-tab-action-icon" data-icon="file"></span>
+                        <span class="new-tab-action-label">Nova nota</span>
+                        <kbd>Ctrl + N</kbd>
+                      </button>
+                      <button class="new-tab-action" id="draft-open-existing" type="button">
+                        <span class="new-tab-action-icon" data-icon="search"></span>
+                        <span class="new-tab-action-label">Abrir arquivo existente</span>
+                        <kbd>Ctrl + O</kbd>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workspace-split mod-horizontal mod-right-split" id="right-split">
+          <div class="workspace-tabs mod-top right-tabs">
+            <div class="workspace-tab-header-container">
+              <div class="workspace-tab-header-container-inner" id="right-tab-headers"></div>
+              <div class="workspace-tab-header-spacer"></div>
+            </div>
+            <div class="workspace-leaf">
+              <div class="workspace-leaf-content" data-type="markdown" id="right-leaf">
+                <div class="view-header" id="right-header">
+                  <div class="view-header-title" id="right-title">Hoje</div>
+                </div>
+                <div class="view-content">
+                  <div class="markdown-preview-view" id="daily-preview"></div>
+                  <button class="leaf-periodic-button" id="open-daily">TODAY</button>
+                  <div class="side-view" id="side-view" hidden></div>
+                  <button class="todo-add-btn" id="add-task"><span>＋</span> Nova tarefa</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="workspace-tabs mod-top calendar-tabs">
+            <div class="workspace-leaf">
+              <div class="workspace-leaf-content" data-type="calendar">
+                <div class="view-content">
+                  <div class="calendar-container" id="calendar"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="status-bar">
+      <div class="status-bar-item" id="stat-links"></div>
+      <div class="status-bar-item mod-icon-only" id="stat-book"></div>
+      <div class="status-bar-item" id="stat-counts">
+        <span class="status-bar-item-segment" id="stat-words"></span>
+        <span class="status-bar-item-segment" id="stat-chars"></span>
+      </div>
+      <div class="status-bar-item mod-icon-only" id="stat-sync"></div>
+    </div>
+  </div>
+
+  <div class="welcome-screen" id="welcome" hidden>
+    <div class="welcome-inner">
+      <div class="welcome-hero">
+        <div class="welcome-mark">
+          <img src="welcome-icon.png" alt="Moss">
+        </div>
+        <h1 class="welcome-title">Moss</h1>
+      </div>
+
+      <div class="welcome-panel">
+        <div class="welcome-row">
+          <span class="welcome-row-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5"></path><path d="M12 12v6"></path><path d="M9 15h6"></path></svg>
+          </span>
+          <div class="welcome-row-text">
+            <div class="welcome-row-title">Criar uma nova nota</div>
+          </div>
+          <button class="welcome-btn mod-primary" id="welcome-new" type="button">Criar</button>
+        </div>
+
+        <div class="welcome-row">
+          <span class="welcome-row-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+          </span>
+          <div class="welcome-row-text">
+            <div class="welcome-row-title">Abrir nota existente</div>
+          </div>
+          <button class="welcome-btn" id="welcome-open" type="button">Abrir</button>
+        </div>
+
+        <div class="welcome-row">
+          <span class="welcome-row-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"></path><path d="M20 4v7h-7"></path></svg>
+          </span>
+          <div class="welcome-row-text">
+            <div class="welcome-row-title">Conectar ao Moss Sync</div>
+          </div>
+          <button class="welcome-btn mod-sync" id="welcome-sync" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 18a4.5 4.5 0 0 0 .5-8.97A6 6 0 0 0 6.2 10.2 4 4 0 0 0 6 18z"></path></svg>
+            <span>Conectar</span>
+          </button>
+        </div>
+
+        <div class="welcome-lang-row">
+          <span class="welcome-lang-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18"></path><path d="M12 3a14 14 0 0 0 0 18"></path></svg>
+          </span>
+          <div class="welcome-select">
+            <select id="welcome-lang" aria-label="Idioma">
+              <option>Português do Brasil</option>
+            </select>
+            <svg class="welcome-select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-container" id="task-modal" hidden>
+    <div class="modal-bg"></div>
+    <div class="modal todo-nova-tarefa-modal">
+      <h3>Nova tarefa</h3>
+      <input class="todo-nova-tarefa-input" id="task-input" placeholder="Descreva a tarefa..." autocomplete="off">
+      <div class="todo-nova-tarefa-acoes">
+        <button id="task-cancel">Cancelar</button>
+        <button id="task-save">Adicionar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-container" id="open-note-modal" hidden>
+    <div class="modal-bg"></div>
+    <div class="modal link-modal">
+      <h3>Abrir arquivo existente</h3>
+      <input class="link-input" id="open-note-input" placeholder="Procurar nota..." autocomplete="off">
+      <div class="link-results" id="open-note-results"></div>
+      <div class="link-actions">
+        <button id="open-note-cancel">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-container" id="tag-modal" hidden>
+    <div class="modal-bg"></div>
+    <div class="modal link-modal">
+      <h3>Nova tag de filtro</h3>
+      <p class="tag-hint">Na nota, digite <code>/tag "nome"</code> e pressione Enter.</p>
+      <input class="link-input" id="tag-input" placeholder="nome da tag" autocomplete="off">
+      <label class="tag-color-row"><span>Cor da tag</span><input type="color" id="tag-color" value="#3f6fa8"></label>
+      <label class="tag-apply"><input type="checkbox" id="tag-apply-note" checked> Adicionar na nota aberta</label>
+      <div class="link-actions">
+        <button id="tag-cancel">Cancelar</button>
+        <button id="tag-create">Criar tag</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-container" id="confirm-modal" hidden>
+    <div class="modal-bg"></div>
+    <div class="modal link-modal confirm-modal">
+      <h3 id="confirm-title">Apagar</h3>
+      <p class="confirm-message" id="confirm-message"></p>
+      <div class="link-actions">
+        <button id="confirm-cancel">Cancelar</button>
+        <button id="confirm-ok" class="mod-danger">Apagar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-container" id="link-modal" hidden>
+    <div class="modal-bg"></div>
+    <div class="modal link-modal">
+      <h3 id="link-title">Adicionar link</h3>
+      <input class="link-input" id="link-input" placeholder="Procurar nota..." autocomplete="off">
+      <div class="link-results" id="link-results"></div>
+      <div class="link-actions">
+        <button id="link-cancel">Cancelar</button>
+        <button id="link-ok" hidden>Adicionar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu" id="app-menu" hidden></div>
+
+  <script src="icons.js"></script>
+  <script src="md.js"></script>
+  <script src="live.js"></script>
+  <script src="sphere.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+(() => { const el=document.getElementById("theme-slot"); const t=el.textContent; const i=t.indexOf("tab-header-container"); return "index="+i; })()

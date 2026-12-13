@@ -1,0 +1,11 @@
+{
+ "--tab-background-active": "#93a893",
+ "--rtm-tab-bg-active": "#93a893",
+ "--rtm-workspace-bg": "#93a893",
+ "--tab-text-color": "oklch(from #7d9a5e 0.5 calc(c * 0.4) h)",
+ "--tab-text-color-active": "oklch(from #7d9a5e 0.5 calc(c * 0.4) h)",
+ "--tab-radius-a": "(vazio)",
+ "--tab-outline-width": "2px",
+ "--tab-outline-color": "oklch(from #7d9a5e 0.2 calc(c * 0.4) h / 0.5)",
+ "--rtm-tab-bg-inactive": "(vazio)"
+}

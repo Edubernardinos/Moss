@@ -1,0 +1,28 @@
+{
+ "tab": {
+  "x": 395,
+  "w": 200,
+  "h": 39,
+  "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box",
+  "border": "1px solid rgba(0, 0, 0, 0)",
+  "radius": "10px",
+  "flex": "0 1 200px"
+ },
+ "inner": {
+  "x": 400,
+  "w": 91,
+  "justify": "center",
+  "pad": "0px 3px 0px 6px"
+ },
+ "title": {
+  "x": 406,
+  "w": 80,
+  "ta": "center",
+  "flex": "1 1 auto"
+ },
+ "close": {
+  "pos": "absolute",
+  "right": "2px",
+  "w": 20
+ }
+}

@@ -1,0 +1,1 @@
+(()=>{const el=document.getElementById("theme-slot");const t=el.textContent;const i=t.indexOf("nav-folder-title::before"); if(i<0) return "no before"; return t.slice(i-50,i+300);})()

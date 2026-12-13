@@ -1,0 +1,9 @@
+navFolder :: border=[] top=[1px solid oklch(0.5 0.0861683 19.2105)] rad=6px bg=rgba(232, 160, 160, 0.14) color=rgb(43, 43, 43) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none rgb(43, 43, 43) beforeW=auto
+navFile :: none
+folderTitle :: border=[0px none oklch(0.5 0.0861683 19.2105)] top=[0px none oklch(0.5 0.0861683 19.2105)] rad=6px bg=rgba(0, 0, 0, 0) color=oklch(0.5 0.0861683 19.2105) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none oklch(0.5 0.0861683 19.2105) beforeW=auto
+fileTitle :: border=[0px none rgb(36, 48, 31)] top=[0px none rgb(36, 48, 31)] rad=6px bg=rgba(0, 0, 0, 0) color=rgb(36, 48, 31) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none rgb(36, 48, 31) beforeW=auto
+children :: border=[] top=[0px none rgb(43, 43, 43)] rad=0px bg=rgba(0, 0, 0, 0) color=rgb(43, 43, 43) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none rgb(43, 43, 43) beforeW=auto
+navFiles :: border=[4px ridge oklch(0.9 0.0223569 89.6937)] top=[4px ridge oklch(0.9 0.0223569 89.6937)] rad=10px bg=oklch(0.98 0.0361392 99.6006) color=rgb(43, 43, 43) before=none beforeBg=rgba(0, 0, 0, 0) beforeBd=0px none rgb(43, 43, 43) beforeW=auto
+children::before content=none pos=static left=auto top=auto w=auto h=auto bl=0px none rgb(43, 43, 43) bg=rgba(0, 0, 0, 0)
+collapseIcon::before content="" w=16px h=16px disp=block
+collapseIcon html=<div class="tree-item-icon collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-chevron-down"><path d="m6 9 6 6 6-6"></path></svg></di

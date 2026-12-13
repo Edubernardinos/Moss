@@ -1,0 +1,41 @@
+{
+  "name": "moss",
+  "productName": "Moss",
+  "version": "0.1.0",
+  "description": "Moss — app local para organizar seus estudos de forma estilizada",
+  "main": "main.js",
+  "author": "Moss",
+  "scripts": {
+    "start": "electron .",
+    "build": "node scripts/make_ico.js && electron-builder --win --dir && node scripts/patch_exe.js"
+  },
+  "build": {
+    "appId": "com.moss.app",
+    "productName": "Moss",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "icon.png",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false,
+      "target": [
+        "dir"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "resedit": "^3.1.1"
+  },
+  "dependencies": {
+    "marked": "^12.0.0"
+  }
+}

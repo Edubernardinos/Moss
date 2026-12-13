@@ -1,0 +1,38 @@
+body :: 0,0,1760,1000 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=hidden bg=rgb(147, 168, 147) h=1000px
+appContainer :: 0,0,1760,1000 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=visible bg=rgba(0, 0, 0, 0) h=1000px
+horizMain :: 0,0,1760,976 | pad=0px mar=0px bd=0px/0px rad=0px disp=block fs=14px ovf=visible bg=rgba(0, 0, 0, 0) h=976px
+workspace :: 0,0,1760,976 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=visible bg=rgb(147, 168, 147) h=976px
+split0[mod-horizontal.mod-left-split] :: 0,0,300,976 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=hidden bg=rgba(0, 0, 0, 0) h=976px
+split1[mod-vertical.mod-root] :: 300,0,1067,976 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=hidden bg=rgba(0, 0, 0, 0) h=976px
+split2[mod-horizontal.mod-right-split] :: 1367,0,393,976 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=hidden bg=rgba(0, 0, 0, 0) h=976px
+tabs0 :: 0,0,300,434 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=visible bg=rgba(0, 0, 0, 0) h=434px
+tabs1 :: 8,442,284,488 | pad=0px mar=8px bd=1px/1px rad=16px disp=flex fs=14px ovf=hidden bg=rgb(232, 226, 210) h=488px
+tabs2 :: 300,0,1067,976 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=visible bg=rgba(0, 0, 0, 0) h=976px
+tabs3 :: 1367,0,393,586 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=visible bg=rgba(0, 0, 0, 0) h=585.609px
+tabs4 :: 1367,586,393,390 | pad=0px mar=0px bd=0px/0px rad=0px disp=flex fs=14px ovf=visible bg=rgba(0, 0, 0, 0) h=390.391px
+leaf0 :: 6,57,288,371 | pad=0px mar=12px 6px 6px bd=0px/0px rad=10px disp=flex fs=14px ovf=visible bg=rgb(147, 168, 147) h=371px
+leaf1 :: 15,500,270,423 | pad=0px mar=12px 6px 6px bd=0px/0px rad=10px disp=flex fs=14px ovf=visible bg=rgb(147, 168, 147) h=423px
+leaf2 :: 306,57,1055,913 | pad=0px mar=12px 6px 6px bd=0px/0px rad=10px disp=flex fs=14px ovf=visible bg=rgb(147, 168, 147) h=913px
+leaf3 :: 1373,57,381,523 | pad=0px mar=12px 6px 6px bd=0px/0px rad=10px disp=flex fs=14px ovf=visible bg=rgb(147, 168, 147) h=522.609px
+leaf4 :: 1375,639,377,329 | pad=0px mar=8px bd=1px/1px rad=16px disp=flex fs=14px ovf=hidden bg=rgba(147, 168, 147, 0.55) h=329.391px
+leafContent0[file-explorer] :: 6,57,288,371 | pad=12px mar=0px bd=4px/4px rad=10px disp=flex fs=14px ovf=visible bg=rgb(232, 226, 210) h=371px
+leafContent1[holo-graph-view] :: 15,500,270,423 | pad=12px mar=0px bd=4px/4px rad=10px disp=flex fs=14px ovf=visible bg=rgb(232, 226, 210) h=423px
+leafContent2[markdown] :: 306,57,1055,913 | pad=12px mar=0px bd=4px/4px rad=10px disp=flex fs=14px ovf=visible bg=rgb(232, 226, 210) h=913px
+leafContent3[markdown] :: 1373,57,381,523 | pad=12px mar=0px bd=4px/4px rad=10px disp=flex fs=14px ovf=visible bg=rgb(232, 226, 210) h=522.609px
+leafContent4[calendar] :: 1376,640,375,327 | pad=12px mar=0px bd=4px/4px rad=10px disp=flex fs=14px ovf=visible bg=rgb(147, 168, 147) h=327.391px
+viewHeader0 :: 26,73,248,50 | pad=4px 6px mar=0px 4px bd=4px/4px rad=10px disp=flex fs=14px ovf=auto bg=rgb(147, 168, 147) h=50px
+viewHeader1 :: 322,73,1023,46 | pad=4px 12px mar=0px bd=4px/4px rad=10px disp=flex fs=14px ovf=auto bg=rgb(147, 168, 147) h=46px
+viewHeader2 :: 1389,73,349,44 | pad=4px 12px mar=0px bd=0px/0px rad=10px disp=flex fs=14px ovf=auto bg=rgba(0, 0, 0, 0) h=44px
+viewContent0 :: 26,131,248,277 | pad=0px mar=0px 4px 4px bd=0px/0px rad=0px disp=block fs=14px ovf=auto bg=rgba(0, 0, 0, 0) h=277px
+viewContent1 :: 35,516,230,387 | pad=10px mar=0px 4px 4px bd=4px/4px rad=10px disp=flex fs=14px ovf=hidden bg=oklch(0.98 0.0361392 99.6006) h=387px
+viewContent2 :: 326,127,1015,823 | pad=0px mar=0px 4px 4px bd=4px/4px rad=10px disp=block fs=14px ovf=auto bg=oklch(0.98 0.0361392 99.6006) h=823px
+viewContent3 :: 1393,125,341,435 | pad=0px mar=0px 4px 4px bd=4px/4px rad=10px disp=block fs=14px ovf=auto bg=oklch(0.98 0.0361392 99.6006) h=434.609px
+viewContent4 :: 1396,656,335,291 | pad=2px mar=0px 4px 4px bd=0px/0px rad=0px disp=block fs=14px ovf=hidden bg=rgba(0, 0, 0, 0) h=291.391px
+navHeader :: 26,73,248,50 | pad=4px 6px mar=0px 4px bd=4px/4px rad=10px disp=flex fs=14px ovf=auto bg=rgb(147, 168, 147) h=50px
+navFiles :: 26,131,240,1555 | pad=4px 6px 20px mar=0px bd=4px/4px rad=10px disp=block fs=13px ovf=visible bg=oklch(0.98 0.0361392 99.6006) h=1555px
+statusBar :: 0,976,1760,24 | pad=4px 8px 4px 4px mar=0px bd=4px/0px rad=0px disp=flex fs=12px ovf=visible bg=rgb(138, 159, 136) h=24px
+NOTE_TAB_HTML: <div class="workspace-tab-header tappable is-active mod-active" aria-label="Aula 1-6"><div class="workspace-tab-header-inner"><div class="workspace-tab-header-inner-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-file"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg></div><div class="workspace-tab-header-inner-title">Aula 1-6</div><div class="workspace-tab-header-inner-close-button" aria-label="Fechar"><svg 
+NOTE_TAB_INNER_HTML: <div class="workspace-tab-header-inner"><div class="workspace-tab-header-inner-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-file"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg></div><div class="workspace-tab-header-inner-title">Aula 1-6</div><div class="workspace-tab-header-inner-close-button" aria-label="Fechar"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="no
+FOLDER_HTML: <div class="nav-folder-title" data-path="Aulas"><div class="tree-item-icon collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-chevron-down"><path d="m6 9 6 6 6-6"></path></svg></div><div class="nav-folder-title-content">Aulas</div></div>
+FILE_HTML: <div class="nav-file-title is-active" data-path="Aulas/Aula 1-6.md" data-ext="md"><span class="nav-file-title-content">Aula 1-6</span></div>
+EXP_ACTIONS_HTML: <div class="nav-buttons-container" id="explorer-actions"><div class="clickable-icon" aria-label="Nova nota" title="Nova nota"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-edit"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"></path></svg></div><div class="clickable-icon" aria-label="Nova pasta" title="Nova pasta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-folder-plus"><path d="M12 10v6"></path><path d="M9 13h6"></path>

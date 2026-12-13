@@ -1,0 +1,19 @@
+LEFT SPLIT children:
+  <div class="workspace-tabs mod-top left-tabs"> 0,0,300,454 pad=0px mar=0px flex=1 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs mod-top sphere-tabs"> 8,462,284,508 pad=0px mar=8px flex=0 0 50% disp=flex bd=1px solid rgba(90, 107, 67, 0.2)
+  <div class="workspace-sidedock-vault-profile"> 0,978,300,38 pad=6px 8px mar=0px flex=0 0 auto disp=flex bd=0px none rgb(43, 43, 43)
+RIGHT SPLIT children:
+  <div class="workspace-tabs mod-top right-tabs"> 1527,0,393,610 pad=0px mar=0px flex=1 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs mod-top calendar-tabs"> 1527,610,393,406 pad=0px mar=0px flex=0 0 40% disp=flex bd=0px none rgb(43, 43, 43)
+rightContainer bg=rgba(0, 0, 0, 0) pad=0px 134px 0px 8px
+ROOT children:
+  <div class="workspace-tabs mod-top"> 300,0,1227,1016 pad=0px mar=0px flex=1 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+leftLeaf 6,57,288,391 pad=0px mar=12px 6px 6px flex=1 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+leftLeafContent 6,57,288,391 pad=12px mar=0px flex=1 1 auto disp=flex bd=4px groove oklch(0.8 0.0381738 145.115) bg=rgb(232, 226, 210)
+gem 314,0,71,22 pad=0px 9px mar=0px 6px flex=0 0 auto disp=block bd=1px solid oklch(0.2 0.0289114 129.601) fs=10px pad=0px 9px mar=0px 6px lh=normal color=rgb(59, 51, 32)
+rootCont pad=0px 4px 0px 8px bg=rgba(0, 0, 0, 0) 300,0,1227,45 pad=0px 4px 0px 8px mar=0px flex=0 0 auto disp=flex bd=
+rootInner pad=1px 6px 0px mar=4px -6px -2px gap=0px 385,4,612,41 pad=1px 6px 0px mar=4px -6px -2px flex=0 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+status color=oklch(1 0.0361392 99.6006) bg=rgb(138, 159, 136) h=24px
+statusItem color=oklch(1 0.0361392 99.6006) lh=normal h=21px pad=3px 4px rad=0px
+titleCont h=16px minh=auto pad=0px ai=center 410,88,973,16 pad=0px mar=0px flex=1 1 auto disp=flex bd=0px none oklch(0.5 0.0361392 129.601)
+parent 410,88,56,16 pad=0px mar=0px flex=0 1 auto disp=block bd=0px none oklch(0.7 0.0361392 129.601) html=<div class="view-header-title-parent" id="crumb-parent">Aulas /</div>

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "toggle-left",
+  "al": null,
+  "x": 262,
+  "w": 30,
+  "vis": true
+ },
+ {
+  "id": "",
+  "al": "Fechar barra lateral esquerda",
+  "x": 268,
+  "w": 18,
+  "vis": true
+ },
+ {
+  "id": "new-tab",
+  "al": "Nova aba",
+  "x": 1003,
+  "w": 26,
+  "vis": true
+ },
+ {
+  "id": "tab-list-center",
+  "al": "Lista de abas",
+  "x": 1293,
+  "w": 26,
+  "vis": true
+ },
+ {
+  "id": "toggle-right",
+  "al": null,
+  "x": 1321,
+  "w": 38,
+  "vis": true
+ },
+ {
+  "id": "",
+  "al": "Fechar barra lateral direita",
+  "x": 1327,
+  "w": 18,
+  "vis": true
+ }
+]

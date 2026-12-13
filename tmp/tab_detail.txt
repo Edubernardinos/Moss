@@ -1,0 +1,48 @@
+[
+ {
+  "al": "2026-12-13",
+  "tab": {
+   "x": 395,
+   "y": 6,
+   "w": 200,
+   "h": 39,
+   "cy": 25.5
+  },
+  "inner": {
+   "x": 401,
+   "y": 8,
+   "w": 190,
+   "h": 34,
+   "cy": 24.8
+  },
+  "title": {
+   "x": 406,
+   "y": 16,
+   "w": 181,
+   "h": 17,
+   "cy": 24
+  },
+  "close": {
+   "x": 568,
+   "y": 24,
+   "w": 20,
+   "h": 20,
+   "cy": 34
+  },
+  "titleFs": "13px",
+  "titleLh": "16.9px",
+  "titleMar": "0px",
+  "titlePad": "0px",
+  "titleAlignSelf": "auto",
+  "innerAlign": "center",
+  "innerH": "34px",
+  "closeTop": "17px",
+  "closeTransform": "matrix(1, 0, 0, 1, -1.06066, -0.848528)",
+  "closePos": "absolute",
+  "closeW": "20px",
+  "closeH": "20px",
+  "closePad": "2px",
+  "closeRight": "2px",
+  "closeOpacity": "0"
+ }
+]

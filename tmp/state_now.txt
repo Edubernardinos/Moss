@@ -1,0 +1,33 @@
+{
+ "tabs": [
+  {
+   "al": "2026-12-13",
+   "x": 395,
+   "w": 200,
+   "h": 39,
+   "act": false
+  },
+  {
+   "al": "2026-12-12",
+   "x": 595,
+   "w": 200,
+   "h": 39,
+   "act": true
+  },
+  {
+   "al": "SnapMode",
+   "x": 795,
+   "w": 200,
+   "h": 39,
+   "act": false
+  }
+ ],
+ "newTabX": 1003,
+ "globe": {
+  "x": 17,
+  "y": 478,
+  "w": 30,
+  "h": 29,
+  "cls": "workspace-tab-header tappable is-active mod-active"
+ }
+}

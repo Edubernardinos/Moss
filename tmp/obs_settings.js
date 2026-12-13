@@ -1,0 +1,1 @@
+(()=>{return JSON.stringify(Object.keys(localStorage).filter(k=>k.toLowerCase().includes("icon")||k.toLowerCase().includes("file")));})()

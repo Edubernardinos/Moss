@@ -1,0 +1,116 @@
+[
+ {
+  "al": "Explorador de arquivos",
+  "x": 8,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Procurar",
+  "x": 44,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Marcadores",
+  "x": 80,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": null,
+  "x": 262,
+  "w": 30,
+  "html": "<divclass=\"clickable-icon\"aria-label=\"Fecharbarralatera"
+ },
+ {
+  "al": "Fechar barra lateral esquerda",
+  "x": 268,
+  "w": 18,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height="
+ },
+ {
+  "al": "Fechar",
+  "x": 488,
+  "w": 20,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height="
+ },
+ {
+  "al": "Nova aba",
+  "x": 603,
+  "w": 26,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height="
+ },
+ {
+  "al": "Lista de abas",
+  "x": 1293,
+  "w": 26,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height="
+ },
+ {
+  "al": null,
+  "x": 1321,
+  "w": 38,
+  "html": "<divclass=\"clickable-icon\"aria-label=\"Fecharbarralatera"
+ },
+ {
+  "al": "Fechar barra lateral direita",
+  "x": 1327,
+  "w": 18,
+  "html": "<svgxmlns=\"http://www.w3.org/2000/svg\"width=\"24\"height="
+ },
+ {
+  "al": "Nota diária",
+  "x": 1375,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Links inversos",
+  "x": 1411,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Links de saída",
+  "x": 1447,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Etiquetas",
+  "x": 1483,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Todas as propriedades",
+  "x": 1519,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Sumário",
+  "x": 1555,
+  "w": 30,
+  "html": "<divclass=\"workspace-tab-header-inner\"><divclass=\"works"
+ },
+ {
+  "al": "Minimizar",
+  "x": 1628,
+  "w": 44,
+  "html": "<svgaria-hidden=\"false\"width=\"12\"height=\"12\"viewBox=\"00"
+ },
+ {
+  "al": "Restaurar para baixo",
+  "x": 1672,
+  "w": 44,
+  "html": "<svgaria-hidden=\"false\"width=\"12\"height=\"12\"viewBox=\"00"
+ },
+ {
+  "al": "Fechar janela",
+  "x": 1716,
+  "w": 44,
+  "html": "<svgaria-hidden=\"false\"width=\"12\"height=\"12\"viewBox=\"00"
+ }
+]

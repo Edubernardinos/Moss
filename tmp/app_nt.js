@@ -1,0 +1,1 @@
+(()=>{const el=document.querySelector("#new-tab");const cs=getComputedStyle(el);const r=el.getBoundingClientRect();return JSON.stringify({rect:[Math.round(r.x),Math.round(r.y),Math.round(r.width),Math.round(r.height)],height:cs.height,padding:cs.padding,margin:cs.margin});})()

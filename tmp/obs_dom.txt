@@ -1,0 +1,143 @@
+=== ROOT_TAB_HEADER ===
+<div class="workspace-tab-header-container"> 0,0,300,45 pad=0px 8px mar=0px disp=flex op=1
+  <div class="workspace-tab-header-container-inner"> 8,6,102,37 pad=1px 0px 7px mar=6px 0px 0px disp=flex op=1
+    <div class="workspace-tab-header tappable is-active"> 8,7,30,29 pad=0px mar=0px disp=flex op=1
+      <div class="workspace-tab-header-inner"> 10,9,28,27 pad=0px 6px mar=0px disp=flex op=1
+        <div class="workspace-tab-header-inner-icon"> 15,14,16,16 pad=0px mar=0px disp=flex op=1
+          <svg class="[object SVGAnimatedString]"> 15,14,16,16 pad=0px mar=0px disp=block op=1 SVGSIZE=16pxx16px
+            <path class="[object SVGAnimatedString]"> 16,16,13,11 pad=0px mar=0px disp=inline op=1
+            <path class="[object SVGAnimatedString]"> 16,20,13,0 pad=0px mar=0px disp=inline op=1
+        <div class="workspace-tab-header-inner-title"> HIDDEN
+        <div class="workspace-tab-header-status-container"> HIDDEN
+        <div class="workspace-tab-header-inner-close-button"> HIDDEN
+    <div class="workspace-tab-header tappable"> 44,7,30,29 pad=0px mar=0px disp=flex op=1
+      <div class="workspace-tab-header-inner"> 44,7,28,27 pad=0px 6px mar=0px disp=flex op=1
+        <div class="workspace-tab-header-inner-icon"> 49,12,16,16 pad=0px mar=0px disp=flex op=0.85
+          <svg class="[object SVGAnimatedString]"> 49,12,16,16 pad=0px mar=0px disp=block op=1 SVGSIZE=16pxx16px
+            <path class="[object SVGAnimatedString]"> 60,23,3,3 pad=0px mar=0px disp=inline op=1
+            <circle class="[object SVGAnimatedString]"> 51,14,11,11 pad=0px mar=0px disp=inline op=1
+        <div class="workspace-tab-header-inner-title"> HIDDEN
+        <div class="workspace-tab-header-status-container"> HIDDEN
+        <div class="workspace-tab-header-inner-close-button"> HIDDEN
+    <div class="workspace-tab-header tappable"> 80,7,30,29 pad=0px mar=0px disp=flex op=1
+      <div class="workspace-tab-header-inner"> 80,7,28,27 pad=0px 6px mar=0px disp=flex op=1
+        <div class="workspace-tab-header-inner-icon"> 85,12,16,16 pad=0px mar=0px disp=flex op=0.85
+          <svg class="[object SVGAnimatedString]"> 85,12,16,16 pad=0px mar=0px disp=block op=1 SVGSIZE=16pxx16px
+            <path class="[object SVGAnimatedString]"> 88,14,9,12 pad=0px mar=0px disp=inline op=1
+        <div class="workspace-tab-header-inner-title"> HIDDEN
+        <div class="workspace-tab-header-status-container"> HIDDEN
+        <div class="workspace-tab-header-inner-close-button"> HIDDEN
+  <div class="workspace-tab-header-new-tab"> HIDDEN
+  <div class="workspace-tab-header-spacer"> 110,0,152,43 pad=0px mar=0px disp=flex op=1
+  <div class="workspace-tab-header-tab-list"> HIDDEN
+  <div class="sidebar-toggle-button mod-primary mod-left"> 262,0,30,45 pad=8px 0px 7px mar=0px disp=flex op=1
+    <div class="clickable-icon"> 262,8,30,30 pad=4px 6px mar=0px disp=flex op=1
+      <svg class="[object SVGAnimatedString]"> 268,14,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+        <rect class="[object SVGAnimatedString]"> 269,15,15,13 pad=0px mar=0px disp=inline op=1
+        <rect class="[object SVGAnimatedString]"> 271,17,4,9 pad=0px mar=0px disp=inline op=1
+=== LEFT_TAB_HEADER ===
+<div class="workspace-tab-header-container"> 0,0,300,45 pad=0px 8px mar=0px disp=flex op=1
+  <div class="workspace-tab-header-container-inner"> 8,6,102,37 pad=1px 0px 7px mar=6px 0px 0px disp=flex op=1
+    <div class="workspace-tab-header tappable is-active"> 8,7,30,29 pad=0px mar=0px disp=flex op=1
+      <div class="workspace-tab-header-inner"> 10,9,28,27 pad=0px 6px mar=0px disp=flex op=1
+        <div class="workspace-tab-header-inner-icon"> 15,14,16,16 pad=0px mar=0px disp=flex op=1
+          <svg class="[object SVGAnimatedString]"> 15,14,16,16 pad=0px mar=0px disp=block op=1 SVGSIZE=16pxx16px
+            <path class="[object SVGAnimatedString]"> 16,16,13,11 pad=0px mar=0px disp=inline op=1
+            <path class="[object SVGAnimatedString]"> 16,20,13,0 pad=0px mar=0px disp=inline op=1
+        <div class="workspace-tab-header-inner-title"> HIDDEN
+        <div class="workspace-tab-header-status-container"> HIDDEN
+        <div class="workspace-tab-header-inner-close-button"> HIDDEN
+    <div class="workspace-tab-header tappable"> 44,7,30,29 pad=0px mar=0px disp=flex op=1
+      <div class="workspace-tab-header-inner"> 44,7,28,27 pad=0px 6px mar=0px disp=flex op=1
+        <div class="workspace-tab-header-inner-icon"> 49,12,16,16 pad=0px mar=0px disp=flex op=0.85
+          <svg class="[object SVGAnimatedString]"> 49,12,16,16 pad=0px mar=0px disp=block op=1 SVGSIZE=16pxx16px
+            <path class="[object SVGAnimatedString]"> 60,23,3,3 pad=0px mar=0px disp=inline op=1
+            <circle class="[object SVGAnimatedString]"> 51,14,11,11 pad=0px mar=0px disp=inline op=1
+        <div class="workspace-tab-header-inner-title"> HIDDEN
+        <div class="workspace-tab-header-status-container"> HIDDEN
+        <div class="workspace-tab-header-inner-close-button"> HIDDEN
+    <div class="workspace-tab-header tappable"> 80,7,30,29 pad=0px mar=0px disp=flex op=1
+      <div class="workspace-tab-header-inner"> 80,7,28,27 pad=0px 6px mar=0px disp=flex op=1
+        <div class="workspace-tab-header-inner-icon"> 85,12,16,16 pad=0px mar=0px disp=flex op=0.85
+          <svg class="[object SVGAnimatedString]"> 85,12,16,16 pad=0px mar=0px disp=block op=1 SVGSIZE=16pxx16px
+            <path class="[object SVGAnimatedString]"> 88,14,9,12 pad=0px mar=0px disp=inline op=1
+        <div class="workspace-tab-header-inner-title"> HIDDEN
+        <div class="workspace-tab-header-status-container"> HIDDEN
+        <div class="workspace-tab-header-inner-close-button"> HIDDEN
+  <div class="workspace-tab-header-new-tab"> HIDDEN
+  <div class="workspace-tab-header-spacer"> 110,0,152,43 pad=0px mar=0px disp=flex op=1
+  <div class="workspace-tab-header-tab-list"> HIDDEN
+  <div class="sidebar-toggle-button mod-primary mod-left"> 262,0,30,45 pad=8px 0px 7px mar=0px disp=flex op=1
+    <div class="clickable-icon"> 262,8,30,30 pad=4px 6px mar=0px disp=flex op=1
+      <svg class="[object SVGAnimatedString]"> 268,14,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+        <rect class="[object SVGAnimatedString]"> 269,15,15,13 pad=0px mar=0px disp=inline op=1
+        <rect class="[object SVGAnimatedString]"> 271,17,4,9 pad=0px mar=0px disp=inline op=1
+=== NOTE_TAB ===
+<div class="workspace-tab-header tappable is-active"> 397,6,200,39 pad=1px 4px 4px mar=0px disp=flex op=1
+  <div class="workspace-tab-header-inner"> 402,8,192,34 pad=0px 3px 0px 6px mar=0px disp=flex op=1
+    <div class="workspace-tab-header-inner-icon"> HIDDEN
+    <div class="workspace-tab-header-inner-title"> 407,16,161,17 pad=0px mar=0px disp=block op=1
+    <div class="workspace-tab-header-status-container"> 570,14,20,20 pad=0px mar=0px disp=flex op=1
+      <div class="workspace-tab-header-status-icon mod-pinned"> 570,14,20,20 pad=2px mar=0px disp=flex op=1
+        <svg class="[object SVGAnimatedString]"> 572,16,16,16 pad=0px mar=0px disp=block op=1 SVGSIZE=16pxx16px
+          <path class="[object SVGAnimatedString]"> 580,27,0,3 pad=0px mar=0px disp=inline op=1
+          <path class="[object SVGAnimatedString]"> 575,17,9,10 pad=0px mar=0px disp=inline op=1
+    <div class="workspace-tab-header-inner-close-button"> HIDDEN
+=== EXP_ACTIONS ===
+<div class="nav-buttons-container"> 32,85,236,26 pad=0px mar=0px disp=flex op=1
+  <div class="clickable-icon nav-action-button"> 67,85,30,26 pad=4px 6px mar=0px disp=flex op=1
+    <svg class="[object SVGAnimatedString]"> 73,89,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+      <path class="[object SVGAnimatedString]"> 75,91,12,12 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 78,90,9,9 pad=0px mar=0px disp=inline op=1
+  <div class="clickable-icon nav-action-button"> 101,85,30,26 pad=4px 6px mar=0px disp=flex op=1
+    <svg class="[object SVGAnimatedString]"> 107,89,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+      <path class="[object SVGAnimatedString]"> 115,96,0,4 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 113,98,4,0 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 108,91,13,11 pad=0px mar=0px disp=inline op=1
+  <div class="clickable-icon nav-action-button"> 135,85,30,26 pad=4px 6px mar=0px disp=flex op=1
+    <svg class="[object SVGAnimatedString]"> 141,89,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+      <path class="[object SVGAnimatedString]"> 143,92,5,3 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 146,92,0,11 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 148,97,3,0 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 148,100,5,0 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 148,102,7,0 pad=0px mar=0px disp=inline op=1
+  <div class="clickable-icon nav-action-button"> 169,85,30,26 pad=4px 6px mar=0px disp=flex op=1
+    <svg class="[object SVGAnimatedString]"> 175,89,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+      <path class="[object SVGAnimatedString]"> 177,90,12,0 pad=0px mar=0px disp=inline op=1
+      <rect class="[object SVGAnimatedString]"> 177,93,12,8 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 177,104,12,0 pad=0px mar=0px disp=inline op=1
+  <div class="clickable-icon nav-action-button"> 203,85,30,26 pad=4px 6px mar=0px disp=flex op=1
+    <svg class="[object SVGAnimatedString]"> 209,89,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+      <path class="[object SVGAnimatedString]"> 214,99,7,3 pad=0px mar=0px disp=inline op=1
+      <path class="[object SVGAnimatedString]"> 214,92,7,3 pad=0px mar=0px disp=inline op=1
+  <div class="clickable-icon nav-action-button"> HIDDEN
+=== VIEW_HEADER ===
+<div class="view-header"> 322,73,1183,46 pad=4px 12px mar=0px disp=flex op=1
+  <div class="view-header-left"> 338,81,64,30 pad=0px mar=0px disp=flex op=1
+    <div class="view-header-nav-buttons"> 338,83,64,26 pad=0px mar=0px disp=flex op=1
+      <button class="clickable-icon"> 338,83,30,26 pad=4px 6px mar=0px disp=flex op=0.4
+        <svg class="[object SVGAnimatedString]"> 344,87,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+          <path class="[object SVGAnimatedString]"> 347,91,5,9 pad=0px mar=0px disp=inline op=1
+          <path class="[object SVGAnimatedString]"> 347,95,9,0 pad=0px mar=0px disp=inline op=1
+      <button class="clickable-icon"> 372,83,30,26 pad=4px 6px mar=0px disp=flex op=0.4
+        <svg class="[object SVGAnimatedString]"> 378,87,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+          <path class="[object SVGAnimatedString]"> 381,95,9,0 pad=0px mar=0px disp=inline op=1
+          <path class="[object SVGAnimatedString]"> 386,91,5,9 pad=0px mar=0px disp=inline op=1
+  <div class="view-header-title-container mod-at-start mod-fade mod-at-end"> 410,81,973,30 pad=0px mar=0px disp=flex op=1
+    <div class="view-header-title-parent"> 410,86,58,21 pad=0px mar=0px disp=flex op=1
+      <span class="view-header-breadcrumb"> 410,86,48,21 pad=2px 4px mar=0px disp=block op=1
+      <span class="view-header-breadcrumb-separator"> 458,86,10,21 pad=2px 1px mar=0px disp=block op=1
+    <div class="view-header-title"> 472,88,48,17 pad=0px mar=0px disp=block op=1
+  <div class="view-actions mod-raised"> 1391,83,98,26 pad=0px mar=0px disp=flex op=1
+    <button class="clickable-icon view-action mod-bookmark mod-bookmarked mod-filled"> 1391,83,30,26 pad=4px 6px mar=0px disp=flex op=1
+      <svg class="[object SVGAnimatedString]"> 1397,87,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+        <path class="[object SVGAnimatedString]"> 1400,89,9,12 pad=0px mar=0px disp=inline op=1
+    <button class="clickable-icon view-action"> 1425,83,30,26 pad=4px 6px mar=0px disp=flex op=1
+      <svg class="[object SVGAnimatedString]"> 1431,87,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+        <path class="[object SVGAnimatedString]"> 1439,92,0,9 pad=0px mar=0px disp=inline op=1
+        <path class="[object SVGAnimatedString]"> 1432,89,13,12 pad=0px mar=0px disp=inline op=1
+    <button class="clickable-icon view-action"> 1459,83,30,26 pad=4px 6px mar=0px disp=flex op=1
+      <svg class="[object SVGAnimatedString]"> 1465,87,16,16 pad=0px mar=0px disp=block op=0.85 SVGSIZE=16pxx16px
+        <circle class="[object SVGAnimatedString]"> 1472,95,1,1 pad=0px mar=0px disp=inline op=1
+        <circle class="[object SVGAnimatedString]"> 1472,90,1,1 pad=0px mar=0px disp=inline op=1
+        <circle class="[object SVGAnimatedString]"> 1472,99,1,1 pad=0px mar=0px disp=inline op=1

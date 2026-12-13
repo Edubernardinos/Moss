@@ -1,0 +1,1 @@
+(()=>{const c=[...document.querySelectorAll(".workspace-tab-header-container")][0];const inner=c.querySelector(".workspace-tab-header-container-inner");const r=inner.getBoundingClientRect();const cs=getComputedStyle(inner);return JSON.stringify({rect:[Math.round(r.x),Math.round(r.y),Math.round(r.width),Math.round(r.height)],margin:cs.margin,padding:cs.padding});})()

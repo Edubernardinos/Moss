@@ -1,0 +1,1 @@
+(()=>{const f=document.querySelector(".nav-folder-title"); if(!f) return "no folder"; return f.outerHTML.slice(0,400);})()

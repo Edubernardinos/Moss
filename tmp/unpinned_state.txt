@@ -1,0 +1,1 @@
+{"cls":"workspace-tab-header tappable","pin":false,"close":true}

@@ -1,0 +1,1 @@
+(() => { return String(document.querySelectorAll("style").length); })()

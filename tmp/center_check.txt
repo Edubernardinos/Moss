@@ -1,0 +1,26 @@
+[
+ {
+  "al": "2026-12-13",
+  "act": false,
+  "tabX": 395,
+  "tabW": 200,
+  "innerX": 5,
+  "innerW": 190,
+  "titleX": 11,
+  "titleW": 179,
+  "offset": 0,
+  "ta": "center"
+ },
+ {
+  "al": "Aula 1-6",
+  "act": true,
+  "tabX": 595,
+  "tabW": 200,
+  "innerX": 6,
+  "innerW": 190,
+  "titleX": 11,
+  "titleW": 181,
+  "offset": 1,
+  "ta": "center"
+ }
+]

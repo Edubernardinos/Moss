@@ -1,0 +1,108 @@
+=== ANCESTRAL nav-files-container ===
+<html class=""> 0,0,1760,1000 pad=0px mar=0px disp=block fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+<body class="theme-light rtm-ss-callout-colored-txt rtm-ss-alternative-checkbox rtm-ss-nav-item-title-txt-unwrap-hover rtm-ss-retro-callout"> 0,0,1760,1000 pad=0px mar=0px disp=flex fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+<div class="app-container"> 0,0,1760,1000 pad=0px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="horizontal-main-container"> 0,0,1760,976 pad=0px mar=0px disp=block fs=15px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace"> 0,0,1760,976 pad=0px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-split mod-horizontal mod-left-split"> 0,0,300,976 pad=0px mar=0px disp=flex fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-tabs mod-top left-tabs"> 0,0,300,462 pad=0px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-leaf"> 6,57,288,405 pad=0px mar=12px 6px 0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-leaf-content"> 6,57,288,405 pad=12px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=8px bd=4px groove oklch(0.8 0.0381738 145.115)
+<div class="view-content"> 22,131,256,315 pad=0px mar=0px disp=block fs=15px lh=normal ovf=hidden gap=8px bd=0px none rgb(43, 43, 43)
+<div class="nav-files-container"> 22,131,256,315 pad=4px 12px 24px mar=0px disp=block fs=15px lh=19.5px ovf=hidden auto gap=normal bd=4px ridge oklch(0.9 0.0223569 89.6937)
+
+=== ARVORE nav-header (3 niveis) ===
+<div class="view-header nav-header"> 22,73,256,50 pad=4px 6px mar=0px disp=block fs=15px lh=normal ovf=auto gap=8px bd=4px groove oklch(0.8 0.0381738 145.115)
+  <div class="nav-buttons-container"> 32,81,236,26 pad=0px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=4px bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 67,81,30,26 pad=4px 6px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-edit"> 73,85,16,16 pad=0px mar=0px disp=block fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 101,81,30,26 pad=4px 6px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-folder-plus"> 107,85,16,16 pad=0px mar=0px disp=block fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 135,81,30,26 pad=4px 6px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-sort-asc"> 141,85,16,16 pad=0px mar=0px disp=block fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 169,81,30,26 pad=4px 6px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-gallery-vertical"> 175,85,16,16 pad=0px mar=0px disp=block fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 203,81,30,26 pad=4px 6px mar=0px disp=flex fs=15px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-chevrons-down-up"> 209,85,16,16 pad=0px mar=0px disp=block fs=15px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+
+=== ARVORE nav-files-container (3 niveis) ===
+<div class="nav-files-container"> 22,131,256,315 pad=4px 12px 24px mar=0px disp=block fs=15px lh=19.5px ovf=hidden auto gap=normal bd=4px ridge oklch(0.9 0.0223569 89.6937)
+  <div class=""> 38,147,216,1732 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="tree-item nav-folder"> 38,147,216,99 pad=0px mar=8px 0px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+      <div class="tree-item-self nav-folder-title is-clickable mod-collapsible"> 40,148,213,26 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0861683 19.2105)
+      <div class="nav-folder-children"> 52,176,201,68 pad=0px 0px 0px 4px mar=0px 0px 0px 12px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+    <div class="tree-item nav-folder"> 38,254,216,99 pad=0px mar=8px 0px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+      <div class="tree-item-self nav-folder-title is-clickable mod-collapsible"> 40,255,213,26 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0878661 84.4393)
+      <div class="nav-folder-children"> 52,283,201,68 pad=0px 0px 0px 4px mar=0px 0px 0px 12px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+    <div class="tree-item nav-folder"> 38,360,216,131 pad=0px mar=8px 0px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+      <div class="tree-item-self nav-folder-title is-clickable mod-collapsible"> 40,361,213,26 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=0.002px bd=0px none oklch(0.5 0.15 64.0404)
+      <div class="nav-folder-children"> 52,389,201,101 pad=0px 0px 0px 4px mar=0px 0px 0px 12px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+    <div class="tree-item nav-folder"> 38,499,216,66 pad=0px mar=8px 0px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+      <div class="tree-item-self nav-folder-title is-clickable mod-collapsible"> 40,500,213,26 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0781014 129.951)
+      <div class="nav-folder-children"> 52,528,201,36 pad=0px 0px 0px 4px mar=0px 0px 0px 12px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+    <div class="tree-item nav-folder"> 38,573,216,485 pad=0px mar=8px 0px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+      <div class="tree-item-self nav-folder-title is-clickable mod-collapsible"> 40,574,213,26 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0451518 248.429)
+      <div class="nav-folder-children"> 52,602,201,455 pad=0px 0px 0px 4px mar=0px 0px 0px 12px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+    <div class="tree-item nav-folder"> 38,1066,216,163 pad=0px mar=8px 0px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+      <div class="tree-item-self nav-folder-title is-clickable mod-collapsible"> 40,1067,213,26 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=0.002px bd=0px none oklch(0.5 0.102263 83.5377)
+      <div class="nav-folder-children"> 52,1095,201,133 pad=0px 0px 0px 4px mar=0px 0px 0px 12px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+    <div class="tree-item nav-file"> 38,1237,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1237,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1269,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1269,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1301,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1301,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1334,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1334,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1366,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1366,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1398,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1398,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1430,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1430,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1462,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1462,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1495,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1495,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1527,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1527,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1559,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1559,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1591,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1591,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1623,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1623,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1655,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1655,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1688,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1688,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1720,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1720,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1752,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1752,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1784,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1784,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1816,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1816,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item nav-file"> 38,1849,216,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,1849,216,30 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+
+=== PRIMEIRA PASTA (4 niveis) ===
+<div class="tree-item nav-folder"> 38,147,216,99 pad=0px mar=8px 0px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+  <div class="tree-item-self nav-folder-title is-clickable mod-collapsible"> 40,148,213,26 pad=4px 8px 4px 23px mar=0px 0px 2px disp=flex fs=14px lh=18.2px ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0861683 19.2105)
+    <div class="tree-item-icon collapse-icon"> 43,153,16,16 pad=0px mar=0px 0px 0px -20px disp=flex fs=9px lh=11.7px ovf=visible gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+      <svg class="svg-icon lucide-chevron-down"> 0,0,0,0 pad=0px mar=0px disp=none fs=9px lh=11.7px ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+        <path class=""> 0,0,0,0 pad=0px mar=0px disp=inline fs=9px lh=11.7px ovf=visible gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+    <div class="tree-item-inner nav-folder-title-content"> 59,152,43,18 pad=0px mar=0px disp=block fs=14px lh=18.2px ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+  <div class="nav-folder-children"> 52,176,201,68 pad=0px 0px 0px 4px mar=0px 0px 0px 12px disp=block fs=15px lh=19.5px ovf=hidden gap=normal bd=
+    <div class="tree-item nav-file"> 58,176,195,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,176,215,30 pad=4px 8px 4px 43px mar=0px 0px 2px -20px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+        <div class="tree-item-inner nav-file-title-content"> 81,180,83,22 pad=2px 7px mar=0px 6px 0px 0px disp=block fs=14px lh=18.2px ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+    <div class="tree-item nav-file"> 58,208,195,30 pad=0px mar=0px 0px 6px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+      <div class="tree-item-self nav-file-title tappable is-clickable"> 38,208,215,30 pad=4px 8px 4px 43px mar=0px 0px 2px -20px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+        <div class="tree-item-inner nav-file-title-content"> 81,212,66,22 pad=2px 7px mar=0px 6px 0px 0px disp=block fs=14px lh=18.2px ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+
+=== PRIMEIRO ARQUIVO (3 niveis) ===
+<div class="tree-item nav-file"> 58,176,195,30 pad=0px mar=0px disp=block fs=15px lh=19.5px ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+  <div class="tree-item-self nav-file-title tappable is-clickable"> 38,176,215,30 pad=4px 8px 4px 43px mar=0px 0px 2px -20px disp=flex fs=14px lh=18.2px ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+    <div class="tree-item-inner nav-file-title-content"> 81,180,83,22 pad=2px 7px mar=0px 6px 0px 0px disp=block fs=14px lh=18.2px ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)

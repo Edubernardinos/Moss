@@ -1,0 +1,16 @@
+[
+ {
+  "al": "2026-12-13",
+  "tabX": 395,
+  "innerX": 396,
+  "innerW": 198,
+  "innerRight": 594
+ },
+ {
+  "al": "Aula 7",
+  "tabX": 595,
+  "innerX": 595,
+  "innerW": 198,
+  "innerRight": 793
+ }
+]

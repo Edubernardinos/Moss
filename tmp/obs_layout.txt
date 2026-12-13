@@ -1,0 +1,24 @@
+LEFT SPLIT children:
+  <hr class="workspace-leaf-resize-handle tappable"> 297,0,3,1016 pad=0px mar=0px flex=1 0 0px disp=block bd=
+  <div class="workspace-sidedock-vault-profile"> 0,978,300,38 pad=6px 8px mar=0px flex=0 0 auto disp=flex bd=0px none rgb(43, 43, 43)
+  <div class="workspace-sidedock-empty-state"> 0,0,0,0 pad=20px 30px mar=0px flex=1 0 0px disp=none bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs mod-top mod-top-left-space"> 0,0,300,482 pad=0px mar=0px flex=50.2079 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs"> 8,490,300,480 pad=0px mar=8px flex=49.7921 0 0px disp=flex bd=1px solid rgba(90, 107, 67, 0.2)
+RIGHT SPLIT children:
+  <hr class="workspace-leaf-resize-handle tappable"> 1527,0,3,1016 pad=0px mar=0px flex=1 0 0px disp=block bd=
+  <div class="workspace-sidedock-empty-state"> 0,0,0,0 pad=20px 30px mar=0px flex=1 0 0px disp=none bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs mod-top mod-top-right-space"> 1527,0,393,566 pad=0px mar=0px flex=55.7114 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs"> 1527,566,393,450 pad=0px mar=0px flex=44.2886 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+rightContainer bg=oklch(0.65 0.0361396 159.599) pad=0px 134px 0px 8px
+ROOT children:
+  <hr class="workspace-leaf-resize-handle tappable"> 0,0,0,0 pad=0px mar=0px flex=1 0 0px disp=none bd=
+  <div class="workspace-tabs mod-top mod-active"> 300,0,1227,1016 pad=0px mar=0px flex=1 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+leftLeaf 6,57,288,425 pad=0px mar=0px flex=1 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+leftLeafContent 6,57,288,425 pad=12px mar=0px flex=0 1 auto disp=flex bd=4px groove oklch(0.8 0.0381515 145.115) bg=rgb(232, 226, 210)
+gem 314,11,77,22 pad=0px 9px mar=0px 6px flex=0 1 auto disp=flex bd=1px solid oklch(0.2 0.0289117 129.599) fs=10px pad=0px 9px mar=0px 6px lh=normal color=rgb(43, 43, 43)
+rootCont pad=0px 8px bg=oklch(0.65 0.0361396 159.599) 300,0,1227,45 pad=0px 8px mar=0px flex=0 0 auto disp=flex bd=
+rootInner pad=1px 6px 0px mar=5px -6px -2px gap=normal 391,5,212,40 pad=1px 6px 0px mar=5px -6px -2px flex=0 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+status color=oklch(1 0.0361396 99.5992) bg=oklch(0.55 0.0361396 99.5992) h=24px
+statusItem color=oklch(1 0.0361396 99.5992) lh=12px h=12px pad=3px 4px rad=10px
+titleCont h=30.0938px minh=auto pad=0px ai=center 410,81,973,30 pad=0px mar=0px flex=1 1 auto disp=flex bd=0px none oklch(0.5 0.0361396 129.599)
+parent 410,86,58,21 pad=0px mar=0px flex=0 100 auto disp=flex bd=0px none oklch(0.7 0.0361396 129.599) html=<div class="view-header-title-parent"><span class="view-header-breadcrumb" aria-label="" draggable="true">Aulas</span><span class="view-header-breadcrumb-separator">/</span></div>

@@ -1,0 +1,1 @@
+(()=>{const el=document.querySelector(".workspace-split.mod-root .view-header"); const p=el.parentElement; const r=p.getBoundingClientRect(); const cs=getComputedStyle(p); return JSON.stringify({parentClass:p.className, rect:{x:r.x,y:r.y,w:r.width,h:r.height}, padding:cs.padding, margin:cs.margin, display:cs.display, gap:cs.gap, flexDirection:cs.flexDirection});})()

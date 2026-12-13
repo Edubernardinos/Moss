@@ -1,0 +1,31 @@
+{
+ "folderClass": "tree-item nav-folder",
+ "bg": "rgba(232, 160, 160, 0.14)",
+ "bd": "1px solid oklch(0.5 0.0861683 19.2105)",
+ "rad": "6px",
+ "shadow": "oklch(0.7 0.090348 99.6006 / 0.5) 0px 2px 0px 0px",
+ "titleColor": "oklch(0.5 0.0861683 19.2105)",
+ "titleWeight": "700",
+ "iconBeforeContent": "\"\"",
+ "iconBeforeMask": "url(\"data:image/svg+xml,%3Csvg id='Flat' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M241.88 110.64a16 16 0 0 0-12.98-6.64H216V88a16 16 0 0 0-16-16h-69.33L102.94 51.2A16.1 16.1 0 0 0 93.33 48H40a16 16 0 0 0-16 16v144a8.06 8.06 0 0 0 .05.85 7.87 7.87 0 0 0 .14.82c0 .07.04.14.06.21a8 8 0 0 0 1.22 2.37 8 8 0 0 0 1.01 1.5c0 .07.13.14.19.21a8 8 0 0 0 1.43 1.25c.03.01.05.02.08.04a7.86 7.86 0 0 0 .74.34c.07.03.14.05.22.08q.31.11.64.2c.09.03.17.05.26.07a8 8 0 0 0 1.57.16H208a8 8 0 0 0 7.59-5.47l28.49-85.47a16 16 0 0 0-2.2-14.83ZM93.33 64l27.74 20.8A16.1 16.1 0 0 0 130.67 88H200v16h-53.58a15.95 15.95 0 0 0-8.87 2.69L117.58 120H69.42a15.92 15.92 0 0 0-14.86 10.06L40 166.46V64Zm108.9 136H43.82L69.42 136h48.16a15.95 15.95 0 0 0 8.87-2.69L146.42 120h82.48Z'/%3E%3C/svg%3E\")",
+ "iconBeforeSize": "16px 16px contain",
+ "iconBeforeBg": "oklch(0.5 0.0861683 19.2105)",
+ "iconBeforeDisplay": "block",
+ "svgDisplay": "none",
+ "childFiles": [
+  {
+   "color": "rgb(36, 48, 31)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "innerBg": "oklch(0.98 0.0361392 99.6006)",
+   "innerBd": "0px none oklch(0.5 0.0861683 19.2105)",
+   "innerPad": "2px 7px"
+  },
+  {
+   "color": "rgb(36, 48, 31)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "innerBg": "oklch(0.98 0.0361392 99.6006)",
+   "innerBd": "0px none oklch(0.5 0.0861683 19.2105)",
+   "innerPad": "2px 7px"
+  }
+ ]
+}

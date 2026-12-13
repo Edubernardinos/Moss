@@ -1,0 +1,11 @@
+{
+ "tabX": 397,
+ "tabW": 200,
+ "titleX": 407,
+ "titleW": 161,
+ "titleLeftGap": 10,
+ "titleRightGap": 29,
+ "textAlign": "center",
+ "innerJustify": "center",
+ "innerAlign": "center"
+}

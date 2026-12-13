@@ -1,0 +1,1 @@
+(()=>{const c=[...document.querySelectorAll(".workspace-tab-header-container")].find(x=>x.querySelector("#gemini"));const cs=getComputedStyle(c);return JSON.stringify({borderTop:cs.borderTopWidth,borderBottom:cs.borderBottomWidth,borderColor:cs.borderBottomColor});})()

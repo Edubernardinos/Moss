@@ -1,0 +1,22 @@
+[
+ {
+  "al": "Nova nota",
+  "p": "M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h1"
+ },
+ {
+  "al": "Nova pasta",
+  "p": "M12 10v6"
+ },
+ {
+  "al": "Mudar ordenação",
+  "p": "m3 8 4-4 4 4"
+ },
+ {
+  "al": "Revelar arquivo atual",
+  "p": "M3 2h18"
+ },
+ {
+  "al": "Recolher tudo",
+  "p": "m7 20 5-5 5 5"
+ }
+]

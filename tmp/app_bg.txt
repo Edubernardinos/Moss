@@ -1,0 +1,9 @@
+rootContainer :: bg=rgba(0, 0, 0, 0) :: {"x":300,"y":0,"width":1227,"height":45,"top":0,"right":1527,"bottom":45,"left":300}
+rootTabs :: bg=rgba(0, 0, 0, 0) :: {"x":300,"y":0,"width":1227,"height":1016,"top":0,"right":1527,"bottom":1016,"left":300}
+rootSplit :: bg=rgba(0, 0, 0, 0) :: {"x":300,"y":0,"width":1227,"height":1016,"top":0,"right":1527,"bottom":1016,"left":300}
+leftContainer :: bg=rgba(0, 0, 0, 0) :: {"x":0,"y":0,"width":300,"height":45,"top":0,"right":300,"bottom":45,"left":0}
+leftSplit :: bg=rgba(0, 0, 0, 0) :: {"x":0,"y":0,"width":300,"height":1016,"top":0,"right":300,"bottom":1016,"left":0}
+workspace :: bg=rgb(147, 168, 147) :: {"x":0,"y":0,"width":1920,"height":1016,"top":0,"right":1920,"bottom":1016,"left":0}
+appContainer :: bg=rgba(0, 0, 0, 0) :: {"x":0,"y":0,"width":1920,"height":1040,"top":0,"right":1920,"bottom":1040,"left":0}
+viewHeader :: bg=rgb(147, 168, 147) :: {"x":322,"y":73,"width":1183,"height":46,"top":73,"right":1505,"bottom":119,"left":322}
+titlebar :: bg=rgba(0, 0, 0, 0) :: {"x":0,"y":0,"width":1920,"height":47,"top":0,"right":1920,"bottom":47,"left":0}

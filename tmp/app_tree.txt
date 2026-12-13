@@ -1,0 +1,103 @@
+=== ANCESTRAL nav-files-container ===
+<html class=""> 0,0,1920,1040 pad=0px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+<body class="theme-light rtm-ss-callout-colored-txt rtm-ss-alternative-checkbox rtm-ss-nav-item-title-txt-unwrap-hover rtm-ss-retro-callout"> 0,0,1920,1040 pad=0px mar=0px disp=flex fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+<div class="app-container"> 0,0,1920,1040 pad=0px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="horizontal-main-container"> 0,0,1920,1016 pad=0px mar=0px disp=block fs=14px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace"> 0,0,1920,1016 pad=0px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-split mod-horizontal mod-left-split"> 0,0,300,1016 pad=0px mar=0px disp=flex fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-tabs mod-top left-tabs"> 0,0,300,454 pad=0px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-leaf"> 6,57,288,391 pad=0px mar=12px 6px 6px disp=flex fs=14px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+<div class="workspace-leaf-content"> 6,57,288,391 pad=12px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=8px bd=4px groove oklch(0.8 0.0381738 145.115)
+<div class="view-content"> 26,131,248,297 pad=0px mar=0px 4px 4px disp=block fs=14px lh=normal ovf=auto gap=8px bd=0px none rgb(43, 43, 43)
+<div class="nav-files-container"> 26,131,240,830 pad=4px 6px 20px mar=0px disp=block fs=13px lh=normal ovf=visible gap=normal bd=4px ridge oklch(0.9 0.0223569 89.6937)
+
+=== ARVORE nav-header (3 niveis) ===
+<div class="view-header nav-header"> 26,73,248,50 pad=4px 6px mar=0px 4px disp=flex fs=14px lh=normal ovf=auto gap=8px bd=4px groove oklch(0.8 0.0381738 145.115)
+  <div class="nav-buttons-container"> 98,85,166,26 pad=0px mar=0px 0px 0px 62px disp=flex fs=14px lh=normal ovf=visible gap=4px bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 98,85,30,26 pad=0px mar=0px disp=grid fs=14px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-edit"> 104,89,16,16 pad=0px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 132,85,30,26 pad=0px mar=0px disp=grid fs=14px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-folder-plus"> 138,89,16,16 pad=0px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 166,85,30,26 pad=0px mar=0px disp=grid fs=14px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-sort-asc"> 172,89,16,16 pad=0px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 200,85,30,26 pad=0px mar=0px disp=grid fs=14px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-gallery-vertical"> 206,89,16,16 pad=0px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="clickable-icon"> 234,85,30,26 pad=0px mar=0px disp=grid fs=14px lh=normal ovf=visible gap=normal bd=1px solid oklch(0.2 0.0289114 129.601)
+      <svg class="svg-icon lucide-chevrons-down-up"> 240,89,16,16 pad=0px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(43, 43, 43)
+
+=== ARVORE nav-files-container (3 niveis) ===
+<div class="nav-files-container"> 26,131,240,830 pad=4px 6px 20px mar=0px disp=block fs=13px lh=normal ovf=visible gap=normal bd=4px ridge oklch(0.9 0.0223569 89.6937)
+  <div class=""> 36,147,220,790 pad=0px mar=0px disp=block fs=13px lh=normal ovf=visible gap=normal bd=0px none rgb(43, 43, 43)
+    <div class="nav-folder is-collapsed"> 36,147,220,27 pad=0px mar=8px 0px disp=block fs=13px lh=normal ovf=hidden gap=normal bd=
+      <div class="nav-folder-title"> 38,148,217,25 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0861683 19.2105)
+      <div class="nav-folder-children"> 0,0,0,0 pad=0px 0px 0px 14px mar=0px disp=none fs=13px lh=normal ovf=visible gap=normal bd=
+    <div class="nav-folder is-collapsed"> 36,182,220,27 pad=0px mar=8px 0px disp=block fs=13px lh=normal ovf=hidden gap=normal bd=
+      <div class="nav-folder-title"> 38,183,217,25 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0878661 84.4393)
+      <div class="nav-folder-children"> 0,0,0,0 pad=0px 0px 0px 14px mar=0px disp=none fs=13px lh=normal ovf=visible gap=normal bd=
+    <div class="nav-folder is-collapsed"> 36,217,220,27 pad=0px mar=8px 0px disp=block fs=13px lh=normal ovf=hidden gap=normal bd=
+      <div class="nav-folder-title"> 38,218,217,25 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=0.002px bd=0px none oklch(0.5 0.15 64.0404)
+      <div class="nav-folder-children"> 0,0,0,0 pad=0px 0px 0px 14px mar=0px disp=none fs=13px lh=normal ovf=visible gap=normal bd=
+    <div class="nav-folder is-collapsed"> 36,252,220,27 pad=0px mar=8px 0px disp=block fs=13px lh=normal ovf=hidden gap=normal bd=
+      <div class="nav-folder-title"> 38,253,217,25 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0781014 129.951)
+      <div class="nav-folder-children"> 0,0,0,0 pad=0px 0px 0px 14px mar=0px disp=none fs=13px lh=normal ovf=visible gap=normal bd=
+    <div class="nav-folder is-collapsed"> 36,287,220,27 pad=0px mar=8px 0px disp=block fs=13px lh=normal ovf=hidden gap=normal bd=
+      <div class="nav-folder-title"> 38,288,217,25 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0451518 248.429)
+      <div class="nav-folder-children"> 0,0,0,0 pad=0px 0px 0px 14px mar=0px disp=none fs=13px lh=normal ovf=visible gap=normal bd=
+    <div class="nav-folder is-collapsed"> 36,322,220,27 pad=0px mar=8px 0px disp=block fs=13px lh=normal ovf=hidden gap=normal bd=
+      <div class="nav-folder-title"> 38,323,217,25 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=0.002px bd=0px none oklch(0.5 0.102263 83.5377)
+      <div class="nav-folder-children"> 0,0,0,0 pad=0px 0px 0px 14px mar=0px disp=none fs=13px lh=normal ovf=visible gap=normal bd=
+    <div class="nav-file-title"> 36,357,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,361,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,386,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,390,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,415,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,419,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,444,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,448,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,473,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,477,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,502,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,506,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,531,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,535,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,560,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,564,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,589,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,593,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,618,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,622,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,647,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,651,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,676,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,680,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,705,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,709,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,734,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,738,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,763,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,767,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,792,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,796,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,821,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,825,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,850,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,854,204,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,879,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,883,117,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+    <div class="nav-file-title"> 36,908,220,29 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 44,912,100,21 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none rgb(36, 48, 31)
+
+=== PRIMEIRA PASTA (4 niveis) ===
+<div class="nav-folder is-collapsed"> 36,147,220,27 pad=0px mar=8px 0px disp=block fs=13px lh=normal ovf=hidden gap=normal bd=
+  <div class="nav-folder-title"> 38,148,217,25 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=0.002px bd=0px none oklch(0.5 0.0861683 19.2105)
+    <div class="tree-item-icon collapse-icon"> 46,153,16,16 pad=0px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+      <svg class="svg-icon lucide-chevron-down"> 0,0,0,0 pad=0px mar=0px disp=none fs=14px lh=normal ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+        <path class=""> 0,0,0,0 pad=0px mar=0px disp=inline fs=14px lh=normal ovf=visible gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+    <div class="nav-folder-title-content"> 62,152,43,17 pad=0px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+  <div class="nav-folder-children"> 0,0,0,0 pad=0px 0px 0px 14px mar=0px disp=none fs=13px lh=normal ovf=visible gap=normal bd=
+    <div class="nav-file-title"> 0,0,0,0 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 0,0,0,0 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+    <div class="nav-file-title"> 0,0,0,0 pad=4px 8px mar=0px disp=flex fs=14px lh=normal ovf=visible gap=6px bd=0px none rgb(36, 48, 31)
+      <span class="nav-file-title-content"> 0,0,0,0 pad=2px 7px mar=0px disp=block fs=14px lh=normal ovf=hidden gap=normal bd=0px none oklch(0.5 0.0861683 19.2105)
+
+=== PRIMEIRO ARQUIVO (3 niveis) ===

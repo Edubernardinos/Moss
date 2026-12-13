@@ -1,0 +1,19 @@
+LEFT SPLIT children:
+  <div class="workspace-tabs mod-top left-tabs"> 0,0,300,462 pad=0px mar=0px flex=50.2079 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs mod-top sphere-tabs"> 8,470,300,460 pad=0px mar=8px flex=49.7921 0 0px disp=flex bd=1px solid rgba(90, 107, 67, 0.2)
+  <div class="workspace-sidedock-vault-profile"> 0,938,300,38 pad=6px 8px mar=0px flex=0 0 auto disp=flex bd=0px none rgb(43, 43, 43)
+RIGHT SPLIT children:
+  <div class="workspace-tabs mod-top right-tabs"> 1367,0,393,544 pad=0px mar=0px flex=55.7114 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+  <div class="workspace-tabs mod-top calendar-tabs"> 1367,544,393,432 pad=0px mar=0px flex=44.2886 0 0px disp=flex bd=0px none rgb(43, 43, 43)
+rightContainer bg=oklch(0.65 0.0361396 159.599) pad=0px 134px 0px 8px
+ROOT children:
+  <div class="workspace-tabs mod-top"> 300,0,1067,976 pad=0px mar=0px flex=1 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+leftLeaf 6,57,288,405 pad=0px mar=12px 6px 0px flex=1 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+leftLeafContent 6,57,288,405 pad=12px mar=0px flex=1 1 auto disp=flex bd=4px groove oklch(0.8 0.0381738 145.115) bg=rgb(232, 226, 210)
+gem 314,11,75,22 pad=0px 9px mar=0px 6px flex=0 0 auto disp=flex bd=1px solid oklch(0.2 0.0289114 129.601) fs=10px pad=0px 9px mar=0px 6px lh=normal color=rgb(43, 43, 43)
+rootCont pad=0px 8px bg=oklch(0.65 0.0361396 159.599) 300,0,1067,45 pad=0px 8px mar=0px flex=0 0 auto disp=flex bd=
+rootInner pad=1px 6px 0px mar=5px -6px -2px gap=0px 389,5,212,40 pad=1px 6px 0px mar=5px -6px -2px flex=0 1 auto disp=flex bd=0px none rgb(43, 43, 43)
+status color=oklch(1 0.0361392 99.6006) bg=oklch(0.55 0.0361396 99.5992) h=24px
+statusItem color=oklch(1 0.0361392 99.6006) lh=12px h=12px pad=3px 4px rad=10px
+titleCont h=30px minh=30px pad=0px ai=center 410,81,813,30 pad=0px mar=0px flex=1 1 auto disp=flex bd=0px none oklch(0.5 0.0361392 129.601)
+parent 410,86,58,21 pad=0px mar=0px flex=0 100 auto disp=flex bd=0px none oklch(0.7 0.0361392 129.601) html=<div class="view-header-title-parent" id="crumb-parent"><span class="view-header-breadcrumb">To-do</span><span class="view-header-breadcrumb-separator">/</span></div>

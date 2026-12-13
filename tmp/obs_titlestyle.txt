@@ -1,0 +1,21 @@
+{
+ "title": {
+  "flex": "1 1 auto",
+  "textAlign": "left",
+  "display": "block",
+  "width": "161px",
+  "overflow": "hidden",
+  "pad": "0px",
+  "mar": "0px"
+ },
+ "close": {
+  "display": "flex",
+  "width": "20px",
+  "margin": "0px",
+  "opacity": "1"
+ },
+ "icon": {
+  "display": "none",
+  "width": "auto"
+ }
+}

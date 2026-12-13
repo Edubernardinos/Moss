@@ -1,0 +1,38 @@
+[
+ {
+  "tag": "DIV.workspace-tab-header tappable is-active",
+  "v": "#93a893"
+ },
+ {
+  "tag": "DIV.workspace-tab-header-container-inner",
+  "v": "#93a893"
+ },
+ {
+  "tag": "DIV.workspace-tab-header-container",
+  "v": "#93a893"
+ },
+ {
+  "tag": "DIV.workspace-tabs mod-top",
+  "v": "#93a893"
+ },
+ {
+  "tag": "DIV.workspace-split mod-vertical mod-root",
+  "v": "#93a893"
+ },
+ {
+  "tag": "DIV.workspace is-primary-sidedock-open is-left-sidedoc",
+  "v": "#93a893"
+ },
+ {
+  "tag": "DIV.horizontal-main-container",
+  "v": "#93a893"
+ },
+ {
+  "tag": "DIV.app-container",
+  "v": "#93a893"
+ },
+ {
+  "tag": "BODY.theme-light mod-windows is-frameless is-hidden-fra",
+  "v": "#93a893"
+ }
+]

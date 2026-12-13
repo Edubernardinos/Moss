@@ -1,0 +1,8 @@
+[
+ {
+  "aria": "2026-12-13",
+  "cls": "workspace-tab-header tappable is-active mod-active",
+  "innerBg": "rgba(0, 0, 0, 0)",
+  "outerBg": "rgba(0, 0, 0, 0)"
+ }
+]

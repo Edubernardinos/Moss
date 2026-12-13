@@ -1,0 +1,1 @@
+(()=>{const el=document.getElementById("theme-slot");const t=el.textContent;const i=t.indexOf("nav-folder-title");return t.slice(Math.max(0,i-100),i+600);})()

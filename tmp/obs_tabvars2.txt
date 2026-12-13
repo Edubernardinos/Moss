@@ -1,0 +1,1 @@
+{"vars":{"--tab-width":"200px","--tab-max-width":"320px","--tab-radius-active":"10px","--tab-radius-inactive":"(vazio)","--tab-corner-shape":"round","--size-2-3":"6px","--size-4-1":"4px"},"border":"0px none oklch(0.5 0.0361396 129.599)","flex":"1 1 0px","ml":"0px","mr":"0px","bs":"oklch(0.2 0.0361396 129.599 / 0.5) 0px 0px 0px 2px"}

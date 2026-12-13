@@ -1,0 +1,40 @@
+navHeader :: 26,73,248,50 pad=4px 6px mar=0px 4px fs=14px disp=flex op=1 lh=normal gap=8px jc=normal
+navButtons :: 98,85,166,26 pad=0px mar=0px 0px 0px 62px fs=14px disp=flex op=1 lh=normal gap=4px jc=normal
+  act[0] Nova nota :: 98,85,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  act[1] Nova pasta :: 132,85,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  act[2] Mudar ordenação :: 166,85,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  act[3] Revelar arquivo atual :: 200,85,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  act[4] Recolher tudo :: 234,85,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+navFiles :: 26,131,240,1555 pad=4px 6px 20px mar=0px fs=13px disp=block op=1 lh=normal gap=normal jc=normal
+folder[Aulas] :: 38,148,217,25 pad=4px 8px mar=0px fs=14px disp=flex op=1 lh=normal gap=0.002px jc=normal svg=0x0 op=1 ml=0px
+  indicator :: 46,153,16,16 pad=0px mar=0px fs=14px disp=flex op=1 lh=normal gap=normal jc=normal svg=0x0 op=1 ml=0px
+  content :: 62,152,43,17 pad=0px mar=0px fs=14px disp=block op=1 lh=normal gap=normal jc=normal
+folder[Conteúdos] :: 38,241,217,25 pad=4px 8px mar=0px fs=14px disp=flex op=1 lh=normal gap=0.002px jc=normal svg=0x0 op=1 ml=0px
+  indicator :: 46,246,16,16 pad=0px mar=0px fs=14px disp=flex op=1 lh=normal gap=normal jc=normal svg=0x0 op=1 ml=0px
+  content :: 62,245,78,17 pad=0px mar=0px fs=14px disp=block op=1 lh=normal gap=normal jc=normal
+folder[Ferramentas E Atalhos] :: 38,334,217,25 pad=4px 8px mar=0px fs=14px disp=flex op=1 lh=normal gap=0.002px jc=normal svg=0x0 op=1 ml=0px
+  indicator :: 46,339,16,16 pad=0px mar=0px fs=14px disp=flex op=1 lh=normal gap=normal jc=normal svg=0x0 op=1 ml=0px
+  content :: 62,338,181,17 pad=0px mar=0px fs=14px disp=block op=1 lh=normal gap=normal jc=normal
+file[Aulas/Aula 1-6.md] :: 54,173,201,29 pad=4px 8px mar=0px fs=14px disp=flex op=1 lh=normal gap=6px jc=normal nosvg
+  content :: 62,177,83,21 pad=2px 7px mar=0px fs=14px disp=block op=1 lh=normal gap=normal jc=normal
+file[Aulas/Aula 7.md] :: 54,202,201,29 pad=4px 8px mar=0px fs=14px disp=flex op=1 lh=normal gap=6px jc=normal nosvg
+  content :: 62,206,66,21 pad=2px 7px mar=0px fs=14px disp=block op=1 lh=normal gap=normal jc=normal
+file[Conteúdos/Câmera.md] :: 54,266,201,29 pad=4px 8px mar=0px fs=14px disp=flex op=1 lh=normal gap=6px jc=normal nosvg
+  content :: 62,270,66,21 pad=2px 7px mar=0px fs=14px disp=block op=1 lh=normal gap=normal jc=normal
+statusBar :: 0,976,1760,24 pad=4px 8px 4px 4px mar=0px fs=12px disp=flex op=1 lh=normal gap=4px jc=flex-end bg=rgb(138, 159, 136)
+  item[0] :: 1410,980,126,21 pad=3px 4px mar=0px fs=12px disp=flex op=1 lh=normal gap=4px jc=normal bg=rgba(0, 0, 0, 0) rad=0px nosvg
+  item[1] :: 1540,980,97,21 pad=3px 4px mar=0px fs=12px disp=flex op=1 lh=normal gap=4px jc=normal bg=rgba(0, 0, 0, 0) rad=0px nosvg
+  item[2] :: 1641,980,111,21 pad=3px 4px mar=0px fs=12px disp=flex op=1 lh=normal gap=4px jc=normal bg=rgba(0, 0, 0, 0) rad=0px nosvg
+viewHeader :: 322,73,1023,46 pad=4px 12px mar=0px fs=14px disp=flex op=1 lh=normal gap=8px jc=normal
+titleContainer :: 410,88,813,16 pad=0px mar=0px fs=13px disp=flex op=1 lh=normal gap=4px jc=normal
+  child<div class="view-header-title-parent"> :: 410,88,56,16 pad=0px mar=0px fs=13px disp=block op=0.75 lh=normal gap=normal jc=normal
+  child<div class="view-header-title"> :: 470,88,64,16 pad=0px mar=0px fs=13px disp=block op=1 lh=normal gap=normal jc=normal
+  vhIcon[0]  :: 338,83,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  vhIcon[1]  :: 372,83,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  vhIcon[2]  :: 1231,83,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  vhIcon[3]  :: 1265,83,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+  vhIcon[4]  :: 1299,83,30,26 pad=0px mar=0px fs=14px disp=grid op=1 lh=normal gap=normal jc=normal svg=16x16 op=1 ml=0px
+navButtonsView :: 338,83,64,26 pad=0px mar=0px fs=14px disp=flex op=1 lh=normal gap=4px jc=normal
+leafContent :: 306,57,1055,913 pad=12px mar=0px fs=14px disp=flex op=1 lh=normal gap=8px jc=normal bg=rgb(232, 226, 210)
+leaf :: 306,57,1055,913 pad=0px mar=12px 6px 6px fs=14px disp=flex op=1 lh=normal gap=normal jc=normal bg=rgb(147, 168, 147) mar=12px 6px 6px rad=10px
+viewContent :: 326,127,1015,823 pad=0px mar=0px 4px 4px fs=14px disp=block op=1 lh=normal gap=8px jc=normal bg=oklch(0.98 0.0361392 99.6006) mar=0px 4px 4px

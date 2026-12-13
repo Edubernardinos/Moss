@@ -1,0 +1,1 @@
+{"gap":"0px","pad":"1px 6px 0px","mar":"5px -6px -2px","innerH":40,"childGap":"0px","tabW":[200]}

@@ -1,0 +1,1 @@
+{"tabW":200,"innerX":5,"innerW":192,"flex":"0 1 auto","alignSelf":"auto","justify":"center","margin":"0px","padding":"0px 3px 0px 6px"}

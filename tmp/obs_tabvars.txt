@@ -1,0 +1,1 @@
+{"--tab-background-active":"(vazio)","--tab-background-active-hover":"(vazio)","--tab-outline-width":"(vazio)","--tab-outline-color":"(vazio)","--tab-text-color-active":"(vazio)","--tab-background-primary":"(vazio)","--background-primary":"(vazio)"}

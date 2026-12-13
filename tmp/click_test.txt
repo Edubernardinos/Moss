@@ -1,0 +1,1 @@
+{"rightTitle":"Links inversos","sideHidden":false,"dailyHidden":true,"sideHTML":"<div class=\"side-list\"><div class=\"side-item\" data-path=\"Conteúdos/Câmera.md\"><div class=\"side-item-title\">Câmera</div><"}
